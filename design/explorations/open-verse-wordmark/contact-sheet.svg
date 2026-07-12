@@ -1,0 +1,2123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3606 1726" role="img" aria-labelledby="sheet-title sheet-desc">
+  <title id="sheet-title">Open Verse Wordmark — 100 explorations</title>
+  <desc id="sheet-desc">Ten design families with ten custom-drawn uppercase VERSE wordmarks each. Cards alternate Midnight Black and White to test both monochrome colorways.</desc>
+  <rect width="3606" height="1726" fill="#EEF1F6"/>
+  <text x="40" y="58" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">OPEN VERSE WORDMARK</text>
+  <text x="40" y="88" fill="#070A12" opacity="0.68" font-family="Inter, Arial, sans-serif" font-size="15">100 exploratory studies · 10 families × 10 variants · custom SVG geometry · Day Zero</text>
+  <g id="sheet-OVW-F01-01">
+    <rect x="40" y="160" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="56" y="182" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-01 · F01</text>
+    <text x="364" y="182" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(60 202) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143,40 167,40 219,200 195,200"/>
+    <polygon points="247,40 271,40 219,200 195,200"/>
+    <rect x="299" y="40" width="24" height="160"/>
+    <rect x="299" y="40" width="112" height="24"/>
+    <rect x="299" y="108" width="80.64" height="24"/>
+    <rect x="299" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 699.92 64 C 688.94 39.2 620.01 40.8 613.3 83.2 C 602.32 113.6 627.94 118.4 656 126.4 C 690.16 136 715.78 147.2 702.36 169.6 C 693.21 198.4 621.84 198.4 609.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="745" y="40" width="24" height="160"/>
+    <rect x="745" y="40" width="112" height="24"/>
+    <rect x="745" y="108" width="94.64" height="24"/>
+    <rect x="745" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-02">
+    <rect x="394" y="160" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="410" y="182" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-02 · F01</text>
+    <text x="718" y="182" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(414 202) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="143,40 167,40 219,200 195,200"/>
+    <polygon points="247,40 271,40 219,200 195,200"/>
+    <rect x="299" y="40" width="24" height="160"/>
+    <rect x="299" y="40" width="112" height="24"/>
+    <rect x="299" y="108" width="81.54" height="24"/>
+    <rect x="299" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 699.92 64 C 688.94 39.2 620.01 40.8 613.3 83.2 C 602.32 113.6 627.94 118.4 656 126.4 C 690.16 136 715.78 147.2 702.36 169.6 C 693.21 198.4 621.84 198.4 609.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="745" y="40" width="24" height="160"/>
+    <rect x="745" y="40" width="112" height="24"/>
+    <rect x="745" y="108" width="100.54" height="24"/>
+    <rect x="745" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-03">
+    <rect x="748" y="160" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="764" y="182" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-03 · F01</text>
+    <text x="1072" y="182" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(768 202) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143,40 167,40 219,200 195,200"/>
+    <polygon points="247,40 271,40 219,200 195,200"/>
+    <rect x="299" y="40" width="24" height="160"/>
+    <rect x="299" y="40" width="112" height="24"/>
+    <rect x="299" y="108" width="82.43" height="24"/>
+    <rect x="299" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 699.92 64 C 688.94 39.2 620.01 40.8 613.3 83.2 C 602.32 113.6 627.94 118.4 656 126.4 C 690.16 136 715.78 147.2 702.36 169.6 C 693.21 198.4 621.84 198.4 609.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="745" y="40" width="24" height="160"/>
+    <rect x="745" y="40" width="112" height="24"/>
+    <rect x="745" y="108" width="106.43" height="24"/>
+    <rect x="745" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-04">
+    <rect x="1102" y="160" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1118" y="182" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-04 · F01</text>
+    <text x="1426" y="182" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(1122 202) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="142.84,40 166.84,40 218.84,200 194.84,200"/>
+    <polygon points="246.84,40 270.84,40 218.84,200 194.84,200"/>
+    <rect x="298.84" y="40" width="24" height="160"/>
+    <rect x="298.84" y="40" width="112" height="24"/>
+    <rect x="298.84" y="108" width="83.33" height="24"/>
+    <rect x="298.84" y="176" width="112" height="24"/>
+    <rect x="438.84" y="40" width="24" height="160"/>
+    <path d="M 450.84 52 H 513.48 C 535.08 52 535.08 69.8 526.68 83 C 535.08 96.2 535.08 114 513.48 114 H 450.84" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.67,117.6 500.83,117.6 561.56,200 537.56,200"/>
+    <path d="M 699.76 64 C 688.78 39.2 619.85 40.8 613.14 83.2 C 602.16 113.6 627.78 118.4 655.84 126.4 C 690 136 715.62 147.2 702.2 169.6 C 693.05 198.4 621.68 198.4 609.48 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="744.84" y="40" width="24" height="160"/>
+    <rect x="744.84" y="40" width="112" height="24"/>
+    <rect x="744.84" y="108" width="112.33" height="24"/>
+    <rect x="744.84" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-05">
+    <rect x="1456" y="160" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1472" y="182" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-05 · F01</text>
+    <text x="1780" y="182" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(1476 202) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="141.89,40 165.89,40 217.89,200 193.89,200"/>
+    <polygon points="245.89,40 269.89,40 217.89,200 193.89,200"/>
+    <rect x="296.89" y="40" width="24" height="160"/>
+    <rect x="296.89" y="40" width="112" height="24"/>
+    <rect x="296.89" y="108" width="84.22" height="24"/>
+    <rect x="296.89" y="176" width="112" height="24"/>
+    <rect x="435.89" y="40" width="24" height="160"/>
+    <path d="M 447.89 52 H 510.53 C 532.13 52 532.13 69.8 523.73 83 C 532.13 96.2 532.13 114 510.53 114 H 447.89" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="477.72,117.6 497.88,117.6 558.61,200 534.61,200"/>
+    <path d="M 695.81 64 C 684.83 39.2 615.9 40.8 609.19 83.2 C 598.21 113.6 623.83 118.4 651.89 126.4 C 686.05 136 711.67 147.2 698.25 169.6 C 689.1 198.4 617.73 198.4 605.53 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.89" y="40" width="24" height="160"/>
+    <rect x="739.89" y="40" width="112" height="24"/>
+    <rect x="739.89" y="108" width="118.22" height="24"/>
+    <rect x="739.89" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-06">
+    <rect x="1810" y="160" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1826" y="182" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-06 · F01</text>
+    <text x="2134" y="182" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(1830 202) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="138.94,40 162.94,40 214.94,200 190.94,200"/>
+    <polygon points="242.94,40 266.94,40 214.94,200 190.94,200"/>
+    <rect x="293.94" y="40" width="24" height="160"/>
+    <rect x="293.94" y="40" width="112" height="24"/>
+    <rect x="293.94" y="108" width="85.12" height="24"/>
+    <rect x="293.94" y="176" width="112" height="24"/>
+    <rect x="432.94" y="40" width="24" height="160"/>
+    <path d="M 444.94 52 H 507.58 C 529.18 52 529.18 69.8 520.78 83 C 529.18 96.2 529.18 114 507.58 114 H 444.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="474.78,117.6 494.94,117.6 555.66,200 531.66,200"/>
+    <path d="M 692.86 64 C 681.88 39.2 612.95 40.8 606.24 83.2 C 595.26 113.6 620.88 118.4 648.94 126.4 C 683.1 136 708.72 147.2 695.3 169.6 C 686.15 198.4 614.78 198.4 602.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="736.94" y="40" width="24" height="160"/>
+    <rect x="736.94" y="40" width="112" height="24"/>
+    <rect x="736.94" y="108" width="124.12" height="24"/>
+    <rect x="736.94" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-07">
+    <rect x="2164" y="160" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2180" y="182" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-07 · F01</text>
+    <text x="2488" y="182" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(2184 202) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="135.99,40 159.99,40 211.99,200 187.99,200"/>
+    <polygon points="239.99,40 263.99,40 211.99,200 187.99,200"/>
+    <rect x="290.99" y="40" width="24" height="160"/>
+    <rect x="290.99" y="40" width="112" height="24"/>
+    <rect x="290.99" y="108" width="86.02" height="24"/>
+    <rect x="290.99" y="176" width="112" height="24"/>
+    <rect x="429.99" y="40" width="24" height="160"/>
+    <path d="M 441.99 52 H 504.63 C 526.23 52 526.23 69.8 517.83 83 C 526.23 96.2 526.23 114 504.63 114 H 441.99" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="471.83,117.6 491.99,117.6 552.71,200 528.71,200"/>
+    <path d="M 689.91 64 C 678.93 39.2 610 40.8 603.29 83.2 C 592.31 113.6 617.93 118.4 645.99 126.4 C 680.15 136 705.77 147.2 692.35 169.6 C 683.2 198.4 611.83 198.4 599.63 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="733.99" y="40" width="24" height="160"/>
+    <rect x="733.99" y="40" width="112" height="24"/>
+    <rect x="733.99" y="108" width="130.02" height="24"/>
+    <rect x="733.99" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-08">
+    <rect x="2518" y="160" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2534" y="182" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-08 · F01</text>
+    <text x="2842" y="182" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(2538 202) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="133.04,40 157.04,40 209.04,200 185.04,200"/>
+    <polygon points="237.04,40 261.04,40 209.04,200 185.04,200"/>
+    <rect x="288.04" y="40" width="24" height="160"/>
+    <rect x="288.04" y="40" width="112" height="24"/>
+    <rect x="288.04" y="108" width="86.91" height="24"/>
+    <rect x="288.04" y="176" width="112" height="24"/>
+    <rect x="427.04" y="40" width="24" height="160"/>
+    <path d="M 439.04 52 H 501.68 C 523.28 52 523.28 69.8 514.88 83 C 523.28 96.2 523.28 114 501.68 114 H 439.04" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="468.88,117.6 489.04,117.6 549.76,200 525.76,200"/>
+    <path d="M 686.96 64 C 675.98 39.2 607.05 40.8 600.34 83.2 C 589.36 113.6 614.98 118.4 643.04 126.4 C 677.2 136 702.82 147.2 689.4 169.6 C 680.25 198.4 608.88 198.4 596.68 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="731.04" y="40" width="24" height="160"/>
+    <rect x="731.04" y="40" width="112" height="24"/>
+    <rect x="731.04" y="108" width="135.91" height="24"/>
+    <rect x="731.04" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-09">
+    <rect x="2872" y="160" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2888" y="182" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-09 · F01</text>
+    <text x="3196" y="182" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(2892 202) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="132.1,40 156.1,40 208.1,200 184.1,200"/>
+    <polygon points="236.1,40 260.1,40 208.1,200 184.1,200"/>
+    <rect x="286.1" y="40" width="24" height="160"/>
+    <rect x="286.1" y="40" width="112" height="24"/>
+    <rect x="286.1" y="108" width="87.81" height="24"/>
+    <rect x="286.1" y="176" width="112" height="24"/>
+    <rect x="424.1" y="40" width="24" height="160"/>
+    <path d="M 436.1 52 H 498.74 C 520.34 52 520.34 69.8 511.94 83 C 520.34 96.2 520.34 114 498.74 114 H 436.1" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="465.93,117.6 486.09,117.6 546.82,200 522.82,200"/>
+    <path d="M 683.02 64 C 672.04 39.2 603.11 40.8 596.4 83.2 C 585.42 113.6 611.04 118.4 639.1 126.4 C 673.26 136 698.88 147.2 685.46 169.6 C 676.31 198.4 604.94 198.4 592.74 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="726.1" y="40" width="24" height="160"/>
+    <rect x="726.1" y="40" width="112" height="24"/>
+    <rect x="726.1" y="108" width="141.81" height="24"/>
+    <rect x="726.1" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F01-10">
+    <rect x="3226" y="160" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="3242" y="182" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F01-10 · F01</text>
+    <text x="3550" y="182" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Final-E Next Arm</text>
+    <g transform="translate(3246 202) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="129.15,40 153.15,40 205.15,200 181.15,200"/>
+    <polygon points="233.15,40 257.15,40 205.15,200 181.15,200"/>
+    <rect x="283.15" y="40" width="24" height="160"/>
+    <rect x="283.15" y="40" width="112" height="24"/>
+    <rect x="283.15" y="108" width="88.7" height="24"/>
+    <rect x="283.15" y="176" width="112" height="24"/>
+    <rect x="421.15" y="40" width="24" height="160"/>
+    <path d="M 433.15 52 H 495.79 C 517.39 52 517.39 69.8 508.99 83 C 517.39 96.2 517.39 114 495.79 114 H 433.15" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="462.98,117.6 483.14,117.6 543.87,200 519.87,200"/>
+    <path d="M 680.07 64 C 669.09 39.2 600.16 40.8 593.45 83.2 C 582.47 113.6 608.09 118.4 636.15 126.4 C 670.31 136 695.93 147.2 682.51 169.6 C 673.36 198.4 601.99 198.4 589.79 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="723.15" y="40" width="24" height="160"/>
+    <rect x="723.15" y="40" width="112" height="24"/>
+    <rect x="723.15" y="108" width="147.7" height="24"/>
+    <rect x="723.15" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-01">
+    <rect x="40" y="314" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="56" y="336" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-01 · F02</text>
+    <text x="364" y="336" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(60 356) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="81.76" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="80.64" height="24"/>
+    <rect x="741" y="108" width="93.76" height="24"/>
+    <rect x="741" y="176" width="107.52" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-02">
+    <rect x="394" y="314" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="410" y="336" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-02 · F02</text>
+    <text x="718" y="336" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(414 356) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="84" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="83.44" height="24"/>
+    <rect x="741" y="108" width="98" height="24"/>
+    <rect x="741" y="176" width="105.5" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-03">
+    <rect x="748" y="314" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="764" y="336" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-03 · F02</text>
+    <text x="1072" y="336" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(768 356) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="86.24" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="86.24" height="24"/>
+    <rect x="741" y="108" width="102.24" height="24"/>
+    <rect x="741" y="176" width="103.49" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-04">
+    <rect x="1102" y="314" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1118" y="336" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-04 · F02</text>
+    <text x="1426" y="336" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(1122 356) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="81.76" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="89.04" height="24"/>
+    <rect x="741" y="108" width="99.76" height="24"/>
+    <rect x="741" y="176" width="101.47" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-05">
+    <rect x="1456" y="314" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1472" y="336" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-05 · F02</text>
+    <text x="1780" y="336" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(1476 356) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="84" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="91.84" height="24"/>
+    <rect x="741" y="108" width="104" height="24"/>
+    <rect x="741" y="176" width="99.46" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-06">
+    <rect x="1810" y="314" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1826" y="336" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-06 · F02</text>
+    <text x="2134" y="336" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(1830 356) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="86.24" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="94.64" height="24"/>
+    <rect x="741" y="108" width="108.24" height="24"/>
+    <rect x="741" y="176" width="97.44" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-07">
+    <rect x="2164" y="314" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2180" y="336" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-07 · F02</text>
+    <text x="2488" y="336" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(2184 356) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="81.76" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="97.44" height="24"/>
+    <rect x="741" y="108" width="105.76" height="24"/>
+    <rect x="741" y="176" width="95.42" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-08">
+    <rect x="2518" y="314" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2534" y="336" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-08 · F02</text>
+    <text x="2842" y="336" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(2538 356) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="84" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="100.24" height="24"/>
+    <rect x="741" y="108" width="110" height="24"/>
+    <rect x="741" y="176" width="93.41" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-09">
+    <rect x="2872" y="314" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2888" y="336" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-09 · F02</text>
+    <text x="3196" y="336" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(2892 356) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="145.88,40 169.88,40 221.88,200 197.88,200"/>
+    <polygon points="249.88,40 273.88,40 221.88,200 197.88,200"/>
+    <rect x="299.88" y="40" width="24" height="160"/>
+    <rect x="299.88" y="40" width="112" height="24"/>
+    <rect x="299.88" y="108" width="86.24" height="24"/>
+    <rect x="299.88" y="176" width="112" height="24"/>
+    <rect x="437.88" y="40" width="24" height="160"/>
+    <path d="M 449.88 52 H 512.52 C 534.12 52 534.12 69.8 525.72 83 C 534.12 96.2 534.12 114 512.52 114 H 449.88" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.72,117.6 499.88,117.6 560.6,200 536.6,200"/>
+    <path d="M 696.8 64 C 685.82 39.2 616.89 40.8 610.18 83.2 C 599.2 113.6 624.82 118.4 652.88 126.4 C 687.04 136 712.66 147.2 699.24 169.6 C 690.09 198.4 618.72 198.4 606.52 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.88" y="40" width="24" height="160"/>
+    <rect x="739.88" y="40" width="103.04" height="24"/>
+    <rect x="739.88" y="108" width="114.24" height="24"/>
+    <rect x="739.88" y="176" width="91.39" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F02-10">
+    <rect x="3226" y="314" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="3242" y="336" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F02-10 · F02</text>
+    <text x="3550" y="336" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">E Open Frame</text>
+    <g transform="translate(3246 356) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="81.76" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="105.84" height="24"/>
+    <rect x="741" y="108" width="111.76" height="24"/>
+    <rect x="741" y="176" width="89.38" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-01">
+    <rect x="40" y="468" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="56" y="490" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-01 · F03</text>
+    <text x="364" y="490" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(60 510) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="161.5,40 183.5,40 236.5,200 214.5,200"/>
+    <polygon points="267.5,40 289.5,40 236.5,200 214.5,200"/>
+    <rect x="303.5" y="40" width="22" height="160"/>
+    <rect x="303.5" y="40" width="112" height="22"/>
+    <rect x="303.5" y="109" width="85.12" height="22"/>
+    <rect x="303.5" y="178" width="112" height="22"/>
+    <rect x="432.5" y="40" width="22" height="160"/>
+    <path d="M 443.5 51 H 509.24 C 529.04 51 529.04 70.9 521.34 83 C 529.04 95.1 529.04 115 509.24 115 H 443.5" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="475.18,118.3 493.66,118.3 552.66,200 530.66,200"/>
+    <path d="M 685.42 64 C 674.44 39.2 605.51 40.8 598.8 83.2 C 587.82 113.6 613.44 118.4 641.5 126.4 C 675.66 136 701.28 147.2 687.86 169.6 C 678.71 198.4 607.34 198.4 595.14 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="726.5" y="40" width="22" height="160"/>
+    <rect x="726.5" y="40" width="112" height="22"/>
+    <rect x="726.5" y="109" width="103.12" height="22"/>
+    <rect x="726.5" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-02">
+    <rect x="394" y="468" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="410" y="490" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-02 · F03</text>
+    <text x="718" y="490" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(414 510) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="158.3,40 181.3,40 233.8,200 210.8,200"/>
+    <polygon points="263.3,40 286.3,40 233.8,200 210.8,200"/>
+    <rect x="301.3" y="40" width="23" height="160"/>
+    <rect x="301.3" y="40" width="112" height="23"/>
+    <rect x="301.3" y="108.5" width="85.12" height="23"/>
+    <rect x="301.3" y="177" width="112" height="23"/>
+    <rect x="431.7" y="40" width="23" height="160"/>
+    <path d="M 443.2 51.5 H 507.39 C 528.09 51.5 528.09 70.35 520.04 83 C 528.09 95.65 528.09 114.5 507.39 114.5 H 443.2" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="473.96,117.95 493.28,117.95 552.44,200 529.44,200"/>
+    <path d="M 686.42 64 C 675.44 39.2 606.51 40.8 599.8 83.2 C 588.82 113.6 614.44 118.4 642.5 126.4 C 676.66 136 702.28 147.2 688.86 169.6 C 679.71 198.4 608.34 198.4 596.14 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="729.7" y="40" width="23" height="160"/>
+    <rect x="729.7" y="40" width="112" height="23"/>
+    <rect x="729.7" y="108.5" width="107.12" height="23"/>
+    <rect x="729.7" y="177" width="112" height="23"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-03">
+    <rect x="748" y="468" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="764" y="490" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-03 · F03</text>
+    <text x="1072" y="490" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(768 510) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="155.1,40 179.1,40 231.1,200 207.1,200"/>
+    <polygon points="259.1,40 283.1,40 231.1,200 207.1,200"/>
+    <rect x="299.1" y="40" width="24" height="160"/>
+    <rect x="299.1" y="40" width="112" height="24"/>
+    <rect x="299.1" y="108" width="85.12" height="24"/>
+    <rect x="299.1" y="176" width="112" height="24"/>
+    <rect x="430.9" y="40" width="24" height="160"/>
+    <path d="M 442.9 52 H 505.54 C 527.14 52 527.14 69.8 518.74 83 C 527.14 96.2 527.14 114 505.54 114 H 442.9" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="472.74,117.6 492.9,117.6 552.22,200 528.22,200"/>
+    <path d="M 687.42 64 C 676.44 39.2 607.51 40.8 600.8 83.2 C 589.82 113.6 615.44 118.4 643.5 126.4 C 677.66 136 703.28 147.2 689.86 169.6 C 680.71 198.4 609.34 198.4 597.14 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="732.9" y="40" width="24" height="160"/>
+    <rect x="732.9" y="40" width="112" height="24"/>
+    <rect x="732.9" y="108" width="111.12" height="24"/>
+    <rect x="732.9" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-04">
+    <rect x="1102" y="468" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1118" y="490" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-04 · F03</text>
+    <text x="1426" y="490" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(1122 510) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="150.34,40 175.34,40 226.84,200 201.84,200"/>
+    <polygon points="253.34,40 278.34,40 226.84,200 201.84,200"/>
+    <rect x="295.34" y="40" width="25" height="160"/>
+    <rect x="295.34" y="40" width="112" height="25"/>
+    <rect x="295.34" y="107.5" width="85.12" height="25"/>
+    <rect x="295.34" y="175" width="112" height="25"/>
+    <rect x="428.54" y="40" width="25" height="160"/>
+    <path d="M 441.04 52.5 H 502.13 C 524.63 52.5 524.63 69.25 515.88 83 C 524.63 96.75 524.63 113.5 502.13 113.5 H 441.04" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="469.96,117.25 490.96,117.25 550.44,200 525.44,200"/>
+    <path d="M 686.86 64 C 675.88 39.2 606.95 40.8 600.24 83.2 C 589.26 113.6 614.88 118.4 642.94 126.4 C 677.1 136 702.72 147.2 689.3 169.6 C 680.15 198.4 608.78 198.4 596.58 172.8" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="734.54" y="40" width="25" height="160"/>
+    <rect x="734.54" y="40" width="112" height="25"/>
+    <rect x="734.54" y="107.5" width="115.12" height="25"/>
+    <rect x="734.54" y="175" width="112" height="25"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-05">
+    <rect x="1456" y="468" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1472" y="490" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-05 · F03</text>
+    <text x="1780" y="490" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(1476 510) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="145.14,40 167.14,40 220.14,200 198.14,200"/>
+    <polygon points="251.14,40 273.14,40 220.14,200 198.14,200"/>
+    <rect x="291.14" y="40" width="22" height="160"/>
+    <rect x="291.14" y="40" width="112" height="22"/>
+    <rect x="291.14" y="109" width="85.12" height="22"/>
+    <rect x="291.14" y="178" width="112" height="22"/>
+    <rect x="425.74" y="40" width="22" height="160"/>
+    <path d="M 436.74 51 H 502.48 C 522.28 51 522.28 70.9 514.58 83 C 522.28 95.1 522.28 115 502.48 115 H 436.74" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="468.42,118.3 486.9,118.3 549.1,200 527.1,200"/>
+    <path d="M 685.86 64 C 674.88 39.2 605.95 40.8 599.24 83.2 C 588.26 113.6 613.88 118.4 641.94 126.4 C 676.1 136 701.72 147.2 688.3 169.6 C 679.15 198.4 607.78 198.4 595.58 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="735.74" y="40" width="22" height="160"/>
+    <rect x="735.74" y="40" width="112" height="22"/>
+    <rect x="735.74" y="109" width="119.12" height="22"/>
+    <rect x="735.74" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-06">
+    <rect x="1810" y="468" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1826" y="490" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-06 · F03</text>
+    <text x="2134" y="490" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(1830 510) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="139.94,40 162.94,40 215.44,200 192.44,200"/>
+    <polygon points="244.94,40 267.94,40 215.44,200 192.44,200"/>
+    <rect x="286.94" y="40" width="23" height="160"/>
+    <rect x="286.94" y="40" width="112" height="23"/>
+    <rect x="286.94" y="108.5" width="85.12" height="23"/>
+    <rect x="286.94" y="177" width="112" height="23"/>
+    <rect x="422.94" y="40" width="23" height="160"/>
+    <path d="M 434.44 51.5 H 498.63 C 519.33 51.5 519.33 70.35 511.28 83 C 519.33 95.65 519.33 114.5 498.63 114.5 H 434.44" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="465.2,117.95 484.52,117.95 546.88,200 523.88,200"/>
+    <path d="M 684.86 64 C 673.88 39.2 604.95 40.8 598.24 83.2 C 587.26 113.6 612.88 118.4 640.94 126.4 C 675.1 136 700.72 147.2 687.3 169.6 C 678.15 198.4 606.78 198.4 594.58 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="736.94" y="40" width="23" height="160"/>
+    <rect x="736.94" y="40" width="112" height="23"/>
+    <rect x="736.94" y="108.5" width="123.12" height="23"/>
+    <rect x="736.94" y="177" width="112" height="23"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-07">
+    <rect x="2164" y="468" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2180" y="490" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-07 · F03</text>
+    <text x="2488" y="490" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(2184 510) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="134.74,40 158.74,40 210.74,200 186.74,200"/>
+    <polygon points="238.74,40 262.74,40 210.74,200 186.74,200"/>
+    <rect x="282.74" y="40" width="24" height="160"/>
+    <rect x="282.74" y="40" width="112" height="24"/>
+    <rect x="282.74" y="108" width="85.12" height="24"/>
+    <rect x="282.74" y="176" width="112" height="24"/>
+    <rect x="420.14" y="40" width="24" height="160"/>
+    <path d="M 432.14 52 H 494.78 C 516.38 52 516.38 69.8 507.98 83 C 516.38 96.2 516.38 114 494.78 114 H 432.14" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="461.98,117.6 482.14,117.6 544.66,200 520.66,200"/>
+    <path d="M 683.86 64 C 672.88 39.2 603.95 40.8 597.24 83.2 C 586.26 113.6 611.88 118.4 639.94 126.4 C 674.1 136 699.72 147.2 686.3 169.6 C 677.15 198.4 605.78 198.4 593.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="738.14" y="40" width="24" height="160"/>
+    <rect x="738.14" y="40" width="112" height="24"/>
+    <rect x="738.14" y="108" width="127.12" height="24"/>
+    <rect x="738.14" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-08">
+    <rect x="2518" y="468" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2534" y="490" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-08 · F03</text>
+    <text x="2842" y="490" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(2538 510) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="129.54,40 154.54,40 206.04,200 181.04,200"/>
+    <polygon points="232.54,40 257.54,40 206.04,200 181.04,200"/>
+    <rect x="278.54" y="40" width="25" height="160"/>
+    <rect x="278.54" y="40" width="112" height="25"/>
+    <rect x="278.54" y="107.5" width="85.12" height="25"/>
+    <rect x="278.54" y="175" width="112" height="25"/>
+    <rect x="417.34" y="40" width="25" height="160"/>
+    <path d="M 429.84 52.5 H 490.93 C 513.43 52.5 513.43 69.25 504.68 83 C 513.43 96.75 513.43 113.5 490.93 113.5 H 429.84" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="458.76,117.25 479.76,117.25 542.44,200 517.44,200"/>
+    <path d="M 682.86 64 C 671.88 39.2 602.95 40.8 596.24 83.2 C 585.26 113.6 610.88 118.4 638.94 126.4 C 673.1 136 698.72 147.2 685.3 169.6 C 676.15 198.4 604.78 198.4 592.58 172.8" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.34" y="40" width="25" height="160"/>
+    <rect x="739.34" y="40" width="112" height="25"/>
+    <rect x="739.34" y="107.5" width="131.12" height="25"/>
+    <rect x="739.34" y="175" width="112" height="25"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-09">
+    <rect x="2872" y="468" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2888" y="490" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-09 · F03</text>
+    <text x="3196" y="490" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(2892 510) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="124.34,40 146.34,40 199.34,200 177.34,200"/>
+    <polygon points="230.34,40 252.34,40 199.34,200 177.34,200"/>
+    <rect x="274.34" y="40" width="22" height="160"/>
+    <rect x="274.34" y="40" width="112" height="22"/>
+    <rect x="274.34" y="109" width="85.12" height="22"/>
+    <rect x="274.34" y="178" width="112" height="22"/>
+    <rect x="414.54" y="40" width="22" height="160"/>
+    <path d="M 425.54 51 H 491.28 C 511.08 51 511.08 70.9 503.38 83 C 511.08 95.1 511.08 115 491.28 115 H 425.54" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="457.22,118.3 475.7,118.3 541.1,200 519.1,200"/>
+    <path d="M 681.86 64 C 670.88 39.2 601.95 40.8 595.24 83.2 C 584.26 113.6 609.88 118.4 637.94 126.4 C 672.1 136 697.72 147.2 684.3 169.6 C 675.15 198.4 603.78 198.4 591.58 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="740.54" y="40" width="22" height="160"/>
+    <rect x="740.54" y="40" width="112" height="22"/>
+    <rect x="740.54" y="109" width="135.12" height="22"/>
+    <rect x="740.54" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F03-10">
+    <rect x="3226" y="468" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="3242" y="490" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F03-10 · F03</text>
+    <text x="3550" y="490" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Expanding Cadence</text>
+    <g transform="translate(3246 510) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="119.14,40 142.14,40 194.64,200 171.64,200"/>
+    <polygon points="224.14,40 247.14,40 194.64,200 171.64,200"/>
+    <rect x="270.14" y="40" width="23" height="160"/>
+    <rect x="270.14" y="40" width="112" height="23"/>
+    <rect x="270.14" y="108.5" width="85.12" height="23"/>
+    <rect x="270.14" y="177" width="112" height="23"/>
+    <rect x="411.74" y="40" width="23" height="160"/>
+    <path d="M 423.24 51.5 H 487.43 C 508.13 51.5 508.13 70.35 500.08 83 C 508.13 95.65 508.13 114.5 487.43 114.5 H 423.24" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="454,117.95 473.32,117.95 538.88,200 515.88,200"/>
+    <path d="M 680.86 64 C 669.88 39.2 600.95 40.8 594.24 83.2 C 583.26 113.6 608.88 118.4 636.94 126.4 C 671.1 136 696.72 147.2 683.3 169.6 C 674.15 198.4 602.78 198.4 590.58 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.74" y="40" width="23" height="160"/>
+    <rect x="741.74" y="40" width="112" height="23"/>
+    <rect x="741.74" y="108.5" width="139.12" height="23"/>
+    <rect x="741.74" y="177" width="112" height="23"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-01">
+    <rect x="40" y="622" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="56" y="644" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-01 · F04</text>
+    <text x="364" y="644" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(60 664) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="149,40 173,40 225,200 201,200"/>
+    <polygon points="253,40 277,40 225,200 201,200"/>
+    <rect x="302" y="40" width="24" height="160"/>
+    <polygon points="302,40 411,40 414,52 411,64 302,64"/>
+    <polygon points="302,108 380.76,108 383.76,120 380.76,132 302,132"/>
+    <polygon points="302,176 411,176 414,188 411,200 302,200"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 696.92 64 C 685.94 39.2 617.01 40.8 610.3 83.2 C 599.32 113.6 624.94 118.4 653 126.4 C 687.16 136 712.78 147.2 699.36 169.6 C 690.21 198.4 618.84 198.4 606.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739" y="40" width="24" height="160"/>
+    <polygon points="739,40 848,40 851,52 848,64 739,64"/>
+    <polygon points="739,108 837.76,108 840.76,120 837.76,132 739,132"/>
+    <polygon points="739,176 848,176 851,188 848,200 739,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-02">
+    <rect x="394" y="622" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="410" y="644" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-02 · F04</text>
+    <text x="718" y="644" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(414 664) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="145,40 169,40 221,200 197,200"/>
+    <polygon points="249,40 273,40 221,200 197,200"/>
+    <rect x="300" y="40" width="24" height="160"/>
+    <polygon points="300,40 408,40 412,52 408,64 300,64"/>
+    <polygon points="300,108 379.44,108 383.44,120 379.44,132 300,132"/>
+    <polygon points="300,176 408,176 412,188 408,200 300,200"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 698.92 64 C 687.94 39.2 619.01 40.8 612.3 83.2 C 601.32 113.6 626.94 118.4 655 126.4 C 689.16 136 714.78 147.2 701.36 169.6 C 692.21 198.4 620.84 198.4 608.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="743" y="40" width="24" height="160"/>
+    <polygon points="743,40 851,40 855,52 851,64 743,64"/>
+    <polygon points="743,108 846.44,108 850.44,120 846.44,132 743,132"/>
+    <polygon points="743,176 851,176 855,188 851,200 743,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-03">
+    <rect x="748" y="622" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="764" y="644" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-03 · F04</text>
+    <text x="1072" y="644" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(768 664) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="148.44,40 172.44,40 224.44,200 200.44,200"/>
+    <polygon points="252.44,40 276.44,40 224.44,200 200.44,200"/>
+    <rect x="301.44" y="40" width="24" height="160"/>
+    <polygon points="301.44,40 408.44,40 413.44,52 408.44,64 301.44,64"/>
+    <polygon points="301.44,108 381.56,108 386.56,120 381.56,132 301.44,132"/>
+    <polygon points="301.44,176 408.44,176 413.44,188 408.44,200 301.44,200"/>
+    <rect x="438.44" y="40" width="24" height="160"/>
+    <path d="M 450.44 52 H 513.08 C 534.68 52 534.68 69.8 526.28 83 C 534.68 96.2 534.68 114 513.08 114 H 450.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.28,117.6 500.44,117.6 561.16,200 537.16,200"/>
+    <path d="M 696.36 64 C 685.38 39.2 616.45 40.8 609.74 83.2 C 598.76 113.6 624.38 118.4 652.44 126.4 C 686.6 136 712.22 147.2 698.8 169.6 C 689.65 198.4 618.28 198.4 606.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="738.44" y="40" width="24" height="160"/>
+    <polygon points="738.44,40 845.44,40 850.44,52 845.44,64 738.44,64"/>
+    <polygon points="738.44,108 846.56,108 851.56,120 846.56,132 738.44,132"/>
+    <polygon points="738.44,176 845.44,176 850.44,188 845.44,200 738.44,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-04">
+    <rect x="1102" y="622" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1118" y="644" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-04 · F04</text>
+    <text x="1426" y="644" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(1122 664) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="141.6,40 165.6,40 217.6,200 193.6,200"/>
+    <polygon points="245.6,40 269.6,40 217.6,200 193.6,200"/>
+    <rect x="296.6" y="40" width="24" height="160"/>
+    <polygon points="296.6,40 402.6,40 408.6,52 402.6,64 296.6,64"/>
+    <polygon points="296.6,108 377.4,108 383.4,120 377.4,132 296.6,132"/>
+    <polygon points="296.6,176 402.6,176 408.6,188 402.6,200 296.6,200"/>
+    <rect x="435.6" y="40" width="24" height="160"/>
+    <path d="M 447.6 52 H 510.24 C 531.84 52 531.84 69.8 523.44 83 C 531.84 96.2 531.84 114 510.24 114 H 447.6" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="477.44,117.6 497.6,117.6 558.32,200 534.32,200"/>
+    <path d="M 695.52 64 C 684.54 39.2 615.61 40.8 608.9 83.2 C 597.92 113.6 623.54 118.4 651.6 126.4 C 685.76 136 711.38 147.2 697.96 169.6 C 688.81 198.4 617.44 198.4 605.24 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.6" y="40" width="24" height="160"/>
+    <polygon points="739.6,40 845.6,40 851.6,52 845.6,64 739.6,64"/>
+    <polygon points="739.6,108 852.4,108 858.4,120 852.4,132 739.6,132"/>
+    <polygon points="739.6,176 845.6,176 851.6,188 845.6,200 739.6,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-05">
+    <rect x="1456" y="622" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1472" y="644" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-05 · F04</text>
+    <text x="1780" y="644" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(1476 664) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="146.12,40 170.12,40 222.12,200 198.12,200"/>
+    <polygon points="250.12,40 274.12,40 222.12,200 198.12,200"/>
+    <rect x="299.12" y="40" width="24" height="160"/>
+    <polygon points="299.12,40 404.12,40 411.12,52 404.12,64 299.12,64"/>
+    <polygon points="299.12,108 373.88,108 380.88,120 373.88,132 299.12,132"/>
+    <polygon points="299.12,176 404.12,176 411.12,188 404.12,200 299.12,200"/>
+    <rect x="436.12" y="40" width="24" height="160"/>
+    <path d="M 448.12 52 H 510.76 C 532.36 52 532.36 69.8 523.96 83 C 532.36 96.2 532.36 114 510.76 114 H 448.12" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="477.96,117.6 498.12,117.6 558.84,200 534.84,200"/>
+    <path d="M 694.04 64 C 683.06 39.2 614.13 40.8 607.42 83.2 C 596.44 113.6 622.06 118.4 650.12 126.4 C 684.28 136 709.9 147.2 696.48 169.6 C 687.33 198.4 615.96 198.4 603.76 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="736.12" y="40" width="24" height="160"/>
+    <polygon points="736.12,40 841.12,40 848.12,52 841.12,64 736.12,64"/>
+    <polygon points="736.12,108 846.88,108 853.88,120 846.88,132 736.12,132"/>
+    <polygon points="736.12,176 841.12,176 848.12,188 841.12,200 736.12,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-06">
+    <rect x="1810" y="622" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1826" y="644" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-06 · F04</text>
+    <text x="2134" y="644" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(1830 664) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="139.28,40 163.28,40 215.28,200 191.28,200"/>
+    <polygon points="243.28,40 267.28,40 215.28,200 191.28,200"/>
+    <rect x="294.28" y="40" width="24" height="160"/>
+    <polygon points="294.28,40 398.28,40 406.28,52 398.28,64 294.28,64"/>
+    <polygon points="294.28,108 369.72,108 377.72,120 369.72,132 294.28,132"/>
+    <polygon points="294.28,176 398.28,176 406.28,188 398.28,200 294.28,200"/>
+    <rect x="433.28" y="40" width="24" height="160"/>
+    <path d="M 445.28 52 H 507.92 C 529.52 52 529.52 69.8 521.12 83 C 529.52 96.2 529.52 114 507.92 114 H 445.28" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="475.12,117.6 495.28,117.6 556,200 532,200"/>
+    <path d="M 693.2 64 C 682.22 39.2 613.29 40.8 606.58 83.2 C 595.6 113.6 621.22 118.4 649.28 126.4 C 683.44 136 709.06 147.2 695.64 169.6 C 686.49 198.4 615.12 198.4 602.92 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="737.28" y="40" width="24" height="160"/>
+    <polygon points="737.28,40 841.28,40 849.28,52 841.28,64 737.28,64"/>
+    <polygon points="737.28,108 852.72,108 860.72,120 852.72,132 737.28,132"/>
+    <polygon points="737.28,176 841.28,176 849.28,188 841.28,200 737.28,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-07">
+    <rect x="2164" y="622" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2180" y="644" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-07 · F04</text>
+    <text x="2488" y="644" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(2184 664) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="140.44,40 164.44,40 216.44,200 192.44,200"/>
+    <polygon points="244.44,40 268.44,40 216.44,200 192.44,200"/>
+    <rect x="293.44" y="40" width="24" height="160"/>
+    <polygon points="293.44,40 396.44,40 405.44,52 396.44,64 293.44,64"/>
+    <polygon points="293.44,108 369.56,108 378.56,120 369.56,132 293.44,132"/>
+    <polygon points="293.44,176 396.44,176 405.44,188 396.44,200 293.44,200"/>
+    <rect x="430.44" y="40" width="24" height="160"/>
+    <path d="M 442.44 52 H 505.08 C 526.68 52 526.68 69.8 518.28 83 C 526.68 96.2 526.68 114 505.08 114 H 442.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="472.28,117.6 492.44,117.6 553.16,200 529.16,200"/>
+    <path d="M 688.36 64 C 677.38 39.2 608.45 40.8 601.74 83.2 C 590.76 113.6 616.38 118.4 644.44 126.4 C 678.6 136 704.22 147.2 690.8 169.6 C 681.65 198.4 610.28 198.4 598.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="730.44" y="40" width="24" height="160"/>
+    <polygon points="730.44,40 833.44,40 842.44,52 833.44,64 730.44,64"/>
+    <polygon points="730.44,108 850.56,108 859.56,120 850.56,132 730.44,132"/>
+    <polygon points="730.44,176 833.44,176 842.44,188 833.44,200 730.44,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-08">
+    <rect x="2518" y="622" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2534" y="644" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-08 · F04</text>
+    <text x="2842" y="644" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(2538 664) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="133.6,40 157.6,40 209.6,200 185.6,200"/>
+    <polygon points="237.6,40 261.6,40 209.6,200 185.6,200"/>
+    <rect x="288.6" y="40" width="24" height="160"/>
+    <polygon points="288.6,40 390.6,40 400.6,52 390.6,64 288.6,64"/>
+    <polygon points="288.6,108 365.4,108 375.4,120 365.4,132 288.6,132"/>
+    <polygon points="288.6,176 390.6,176 400.6,188 390.6,200 288.6,200"/>
+    <rect x="427.6" y="40" width="24" height="160"/>
+    <path d="M 439.6 52 H 502.24 C 523.84 52 523.84 69.8 515.44 83 C 523.84 96.2 523.84 114 502.24 114 H 439.6" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="469.44,117.6 489.6,117.6 550.32,200 526.32,200"/>
+    <path d="M 687.52 64 C 676.54 39.2 607.61 40.8 600.9 83.2 C 589.92 113.6 615.54 118.4 643.6 126.4 C 677.76 136 703.38 147.2 689.96 169.6 C 680.81 198.4 609.44 198.4 597.24 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="731.6" y="40" width="24" height="160"/>
+    <polygon points="731.6,40 833.6,40 843.6,52 833.6,64 731.6,64"/>
+    <polygon points="731.6,108 856.4,108 866.4,120 856.4,132 731.6,132"/>
+    <polygon points="731.6,176 833.6,176 843.6,188 833.6,200 731.6,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-09">
+    <rect x="2872" y="622" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2888" y="644" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-09 · F04</text>
+    <text x="3196" y="644" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(2892 664) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="138.12,40 162.12,40 214.12,200 190.12,200"/>
+    <polygon points="242.12,40 266.12,40 214.12,200 190.12,200"/>
+    <rect x="291.12" y="40" width="24" height="160"/>
+    <polygon points="291.12,40 392.12,40 403.12,52 392.12,64 291.12,64"/>
+    <polygon points="291.12,108 361.88,108 372.88,120 361.88,132 291.12,132"/>
+    <polygon points="291.12,176 392.12,176 403.12,188 392.12,200 291.12,200"/>
+    <rect x="428.12" y="40" width="24" height="160"/>
+    <path d="M 440.12 52 H 502.76 C 524.36 52 524.36 69.8 515.96 83 C 524.36 96.2 524.36 114 502.76 114 H 440.12" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="469.96,117.6 490.12,117.6 550.84,200 526.84,200"/>
+    <path d="M 686.04 64 C 675.06 39.2 606.13 40.8 599.42 83.2 C 588.44 113.6 614.06 118.4 642.12 126.4 C 676.28 136 701.9 147.2 688.48 169.6 C 679.33 198.4 607.96 198.4 595.76 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="728.12" y="40" width="24" height="160"/>
+    <polygon points="728.12,40 829.12,40 840.12,52 829.12,64 728.12,64"/>
+    <polygon points="728.12,108 850.88,108 861.88,120 850.88,132 728.12,132"/>
+    <polygon points="728.12,176 829.12,176 840.12,188 829.12,200 728.12,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F04-10">
+    <rect x="3226" y="622" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="3242" y="644" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F04-10 · F04</text>
+    <text x="3550" y="644" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Forward Terminal Cuts</text>
+    <g transform="translate(3246 664) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="131.28,40 155.28,40 207.28,200 183.28,200"/>
+    <polygon points="235.28,40 259.28,40 207.28,200 183.28,200"/>
+    <rect x="286.28" y="40" width="24" height="160"/>
+    <polygon points="286.28,40 386.28,40 398.28,52 386.28,64 286.28,64"/>
+    <polygon points="286.28,108 357.72,108 369.72,120 357.72,132 286.28,132"/>
+    <polygon points="286.28,176 386.28,176 398.28,188 386.28,200 286.28,200"/>
+    <rect x="425.28" y="40" width="24" height="160"/>
+    <path d="M 437.28 52 H 499.92 C 521.52 52 521.52 69.8 513.12 83 C 521.52 96.2 521.52 114 499.92 114 H 437.28" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="467.12,117.6 487.28,117.6 548,200 524,200"/>
+    <path d="M 685.2 64 C 674.22 39.2 605.29 40.8 598.58 83.2 C 587.6 113.6 613.22 118.4 641.28 126.4 C 675.44 136 701.06 147.2 687.64 169.6 C 678.49 198.4 607.12 198.4 594.92 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="729.28" y="40" width="24" height="160"/>
+    <polygon points="729.28,40 829.28,40 841.28,52 829.28,64 729.28,64"/>
+    <polygon points="729.28,108 856.72,108 868.72,120 856.72,132 729.28,132"/>
+    <polygon points="729.28,176 829.28,176 841.28,188 829.28,200 729.28,200"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-01">
+    <rect x="40" y="776" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="56" y="798" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-01 · F05</text>
+    <text x="364" y="798" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(60 818) scale(0.3)" color="#070A12" fill="currentColor">
+      <path d="M 160 52 L 204 194 L 258 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="297" y="40" width="24" height="160" rx="12"/>
+    <rect x="297" y="40" width="112" height="24" rx="12"/>
+    <rect x="297" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="297" y="176" width="112" height="24" rx="12"/>
+    <rect x="436" y="40" width="24" height="160" rx="12"/>
+    <path d="M 448 52 H 510.64 C 532.24 52 532.24 69.8 523.84 83 C 532.24 96.2 532.24 114 510.64 114 H 448" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 487.92 117.6 L 548.72 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 695.92 64 C 684.94 39.2 616.01 40.8 609.3 83.2 C 598.32 113.6 623.94 118.4 652 126.4 C 686.16 136 711.78 147.2 698.36 169.6 C 689.21 198.4 617.84 198.4 605.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="740" y="40" width="24" height="160" rx="12"/>
+    <rect x="740" y="40" width="112" height="24" rx="12"/>
+    <rect x="740" y="108" width="109.12" height="24" rx="12"/>
+    <rect x="740" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-02">
+    <rect x="394" y="776" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="410" y="798" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-02 · F05</text>
+    <text x="718" y="798" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(414 818) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <path d="M 157.94 52 L 203.94 194 L 257.94 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="296.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="296.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="296.94" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="296.94" y="176" width="112" height="24" rx="12"/>
+    <rect x="435.94" y="40" width="24" height="160" rx="12"/>
+    <path d="M 447.94 52 H 510.58 C 532.18 52 532.18 69.8 523.78 83 C 532.18 96.2 532.18 114 510.58 114 H 447.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 487.86 117.6 L 549.66 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 695.86 64 C 684.88 39.2 615.95 40.8 609.24 83.2 C 598.26 113.6 623.88 118.4 651.94 126.4 C 686.1 136 711.72 147.2 698.3 169.6 C 689.15 198.4 617.78 198.4 605.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="739.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="739.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="739.94" y="108" width="114.12" height="24" rx="12"/>
+    <rect x="739.94" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-03">
+    <rect x="748" y="776" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="764" y="798" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-03 · F05</text>
+    <text x="1072" y="798" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(768 818) scale(0.3)" color="#070A12" fill="currentColor">
+      <path d="M 154.44 52 L 202.44 194 L 256.44 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="295.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="295.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="295.44" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="295.44" y="176" width="112" height="24" rx="12"/>
+    <rect x="434.44" y="40" width="24" height="160" rx="12"/>
+    <path d="M 446.44 52 H 509.08 C 530.68 52 530.68 69.8 522.28 83 C 530.68 96.2 530.68 114 509.08 114 H 446.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 486.36 117.6 L 549.16 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 694.36 64 C 683.38 39.2 614.45 40.8 607.74 83.2 C 596.76 113.6 622.38 118.4 650.44 126.4 C 684.6 136 710.22 147.2 696.8 169.6 C 687.65 198.4 616.28 198.4 604.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="738.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="738.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="738.44" y="108" width="119.12" height="24" rx="12"/>
+    <rect x="738.44" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-04">
+    <rect x="1102" y="776" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1118" y="798" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-04 · F05</text>
+    <text x="1426" y="798" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(1122 818) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <path d="M 150.94 52 L 200.94 194 L 254.94 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="293.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="293.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="293.94" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="293.94" y="176" width="112" height="24" rx="12"/>
+    <rect x="432.94" y="40" width="24" height="160" rx="12"/>
+    <path d="M 444.94 52 H 507.58 C 529.18 52 529.18 69.8 520.78 83 C 529.18 96.2 529.18 114 507.58 114 H 444.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 484.86 117.6 L 548.66 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 692.86 64 C 681.88 39.2 612.95 40.8 606.24 83.2 C 595.26 113.6 620.88 118.4 648.94 126.4 C 683.1 136 708.72 147.2 695.3 169.6 C 686.15 198.4 614.78 198.4 602.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="736.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="736.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="736.94" y="108" width="124.12" height="24" rx="12"/>
+    <rect x="736.94" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-05">
+    <rect x="1456" y="776" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1472" y="798" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-05 · F05</text>
+    <text x="1780" y="798" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(1476 818) scale(0.3)" color="#070A12" fill="currentColor">
+      <path d="M 147.44 52 L 199.44 194 L 253.44 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="292.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="292.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="292.44" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="292.44" y="176" width="112" height="24" rx="12"/>
+    <rect x="431.44" y="40" width="24" height="160" rx="12"/>
+    <path d="M 443.44 52 H 506.08 C 527.68 52 527.68 69.8 519.28 83 C 527.68 96.2 527.68 114 506.08 114 H 443.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 483.36 117.6 L 548.16 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 691.36 64 C 680.38 39.2 611.45 40.8 604.74 83.2 C 593.76 113.6 619.38 118.4 647.44 126.4 C 681.6 136 707.22 147.2 693.8 169.6 C 684.65 198.4 613.28 198.4 601.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="735.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="735.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="735.44" y="108" width="129.12" height="24" rx="12"/>
+    <rect x="735.44" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-06">
+    <rect x="1810" y="776" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1826" y="798" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-06 · F05</text>
+    <text x="2134" y="798" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(1830 818) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <path d="M 155 52 L 209 194 L 263 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="302" y="40" width="24" height="160" rx="12"/>
+    <rect x="302" y="40" width="112" height="24" rx="12"/>
+    <rect x="302" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="302" y="176" width="112" height="24" rx="12"/>
+    <rect x="441" y="40" width="24" height="160" rx="12"/>
+    <path d="M 453 52 H 515.64 C 537.24 52 537.24 69.8 528.84 83 C 537.24 96.2 537.24 114 515.64 114 H 453" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 492.92 117.6 L 558.72 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 700.92 64 C 689.94 39.2 621.01 40.8 614.3 83.2 C 603.32 113.6 628.94 118.4 657 126.4 C 691.16 136 716.78 147.2 703.36 169.6 C 694.21 198.4 622.84 198.4 610.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="745" y="40" width="24" height="160" rx="12"/>
+    <rect x="745" y="40" width="112" height="24" rx="12"/>
+    <rect x="745" y="108" width="109.12" height="24" rx="12"/>
+    <rect x="745" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-07">
+    <rect x="2164" y="776" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2180" y="798" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-07 · F05</text>
+    <text x="2488" y="798" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(2184 818) scale(0.3)" color="#070A12" fill="currentColor">
+      <path d="M 152.94 52 L 208.94 194 L 262.94 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="301.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="301.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="301.94" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="301.94" y="176" width="112" height="24" rx="12"/>
+    <rect x="440.94" y="40" width="24" height="160" rx="12"/>
+    <path d="M 452.94 52 H 515.58 C 537.18 52 537.18 69.8 528.78 83 C 537.18 96.2 537.18 114 515.58 114 H 452.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 492.86 117.6 L 559.66 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 700.86 64 C 689.88 39.2 620.95 40.8 614.24 83.2 C 603.26 113.6 628.88 118.4 656.94 126.4 C 691.1 136 716.72 147.2 703.3 169.6 C 694.15 198.4 622.78 198.4 610.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="744.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="744.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="744.94" y="108" width="114.12" height="24" rx="12"/>
+    <rect x="744.94" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-08">
+    <rect x="2518" y="776" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2534" y="798" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-08 · F05</text>
+    <text x="2842" y="798" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(2538 818) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <path d="M 149.44 52 L 207.44 194 L 261.44 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="300.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="300.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="300.44" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="300.44" y="176" width="112" height="24" rx="12"/>
+    <rect x="439.44" y="40" width="24" height="160" rx="12"/>
+    <path d="M 451.44 52 H 514.08 C 535.68 52 535.68 69.8 527.28 83 C 535.68 96.2 535.68 114 514.08 114 H 451.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 491.36 117.6 L 559.16 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 699.36 64 C 688.38 39.2 619.45 40.8 612.74 83.2 C 601.76 113.6 627.38 118.4 655.44 126.4 C 689.6 136 715.22 147.2 701.8 169.6 C 692.65 198.4 621.28 198.4 609.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="743.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="743.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="743.44" y="108" width="119.12" height="24" rx="12"/>
+    <rect x="743.44" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-09">
+    <rect x="2872" y="776" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2888" y="798" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-09 · F05</text>
+    <text x="3196" y="798" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(2892 818) scale(0.3)" color="#070A12" fill="currentColor">
+      <path d="M 145.94 52 L 205.94 194 L 259.94 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="298.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="298.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="298.94" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="298.94" y="176" width="112" height="24" rx="12"/>
+    <rect x="437.94" y="40" width="24" height="160" rx="12"/>
+    <path d="M 449.94 52 H 512.58 C 534.18 52 534.18 69.8 525.78 83 C 534.18 96.2 534.18 114 512.58 114 H 449.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 489.86 117.6 L 557.94 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 697.86 64 C 686.88 39.2 617.95 40.8 611.24 83.2 C 600.26 113.6 625.88 118.4 653.94 126.4 C 688.1 136 713.72 147.2 700.3 169.6 C 691.15 198.4 619.78 198.4 607.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="741.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="741.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="741.94" y="108" width="124.12" height="24" rx="12"/>
+    <rect x="741.94" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F05-10">
+    <rect x="3226" y="776" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="3242" y="798" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F05-10 · F05</text>
+    <text x="3550" y="798" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Human Joints</text>
+    <g transform="translate(3246 818) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <path d="M 142.44 52 L 204.44 194 L 258.44 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="297.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="297.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="297.44" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="297.44" y="176" width="112" height="24" rx="12"/>
+    <rect x="436.44" y="40" width="24" height="160" rx="12"/>
+    <path d="M 448.44 52 H 511.08 C 532.68 52 532.68 69.8 524.28 83 C 532.68 96.2 532.68 114 511.08 114 H 448.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 488.36 117.6 L 556.44 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 696.36 64 C 685.38 39.2 616.45 40.8 609.74 83.2 C 598.76 113.6 624.38 118.4 652.44 126.4 C 686.6 136 712.22 147.2 698.8 169.6 C 689.65 198.4 618.28 198.4 606.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="740.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="740.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="740.44" y="108" width="129.12" height="24" rx="12"/>
+    <rect x="740.44" y="176" width="112" height="24" rx="12"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-01">
+    <rect x="40" y="930" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="56" y="952" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-01 · F06</text>
+    <text x="364" y="952" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(60 972) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 169,40 222,200 200,200"/>
+    <polygon points="253,40 275,40 222,200 200,200"/>
+    <rect x="301" y="40" width="22" height="160"/>
+    <rect x="301" y="40" width="112" height="22"/>
+    <rect x="301" y="109" width="85.12" height="22"/>
+    <rect x="301" y="178" width="112" height="22"/>
+    <rect x="439" y="40" width="22" height="160"/>
+    <path d="M 450 51 H 515.74 C 535.54 51 535.54 65.9 527.84 78 C 535.54 90.1 535.54 105 515.74 105 H 454" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.68,108.3 500.16,108.3 557.16,200 535.16,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="22" height="160"/>
+    <rect x="741" y="40" width="112" height="22"/>
+    <rect x="741" y="109" width="111.12" height="22"/>
+    <rect x="741" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-02">
+    <rect x="394" y="930" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="410" y="952" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-02 · F06</text>
+    <text x="718" y="952" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(414 972) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 170,40 222.5,200 199.5,200"/>
+    <polygon points="252,40 275,40 222.5,200 199.5,200"/>
+    <rect x="301" y="40" width="23" height="160"/>
+    <rect x="301" y="40" width="112" height="23"/>
+    <rect x="301" y="108.5" width="85.12" height="23"/>
+    <rect x="301" y="177" width="112" height="23"/>
+    <rect x="439" y="40" width="23" height="160"/>
+    <path d="M 450.5 51.5 H 514.69 C 535.39 51.5 535.39 66.85 527.34 79.5 C 535.39 92.15 535.39 107.5 514.69 107.5 H 456.5" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.26,110.95 500.58,110.95 557.94,200 534.94,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="23" height="160"/>
+    <rect x="741" y="40" width="112" height="23"/>
+    <rect x="741" y="108.5" width="111.12" height="23"/>
+    <rect x="741" y="177" width="112" height="23"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-03">
+    <rect x="748" y="930" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="764" y="952" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-03 · F06</text>
+    <text x="1072" y="952" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(768 972) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="85.12" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 67.8 526.84 81 C 535.24 94.2 535.24 110 513.64 110 H 459" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,113.6 501,113.6 558.72,200 534.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="112" height="24"/>
+    <rect x="741" y="108" width="111.12" height="24"/>
+    <rect x="741" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-04">
+    <rect x="1102" y="930" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1118" y="952" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-04 · F06</text>
+    <text x="1426" y="952" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(1122 972) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 169,40 222,200 200,200"/>
+    <polygon points="253,40 275,40 222,200 200,200"/>
+    <rect x="301" y="40" width="22" height="160"/>
+    <rect x="301" y="40" width="112" height="22"/>
+    <rect x="301" y="109" width="85.12" height="22"/>
+    <rect x="301" y="178" width="112" height="22"/>
+    <rect x="439" y="40" width="22" height="160"/>
+    <path d="M 450 51 H 515.74 C 535.54 51 535.54 70.4 527.84 82.5 C 535.54 94.6 535.54 114 515.74 114 H 460" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.68,117.3 500.16,117.3 560.16,200 538.16,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="22" height="160"/>
+    <rect x="741" y="40" width="112" height="22"/>
+    <rect x="741" y="109" width="111.12" height="22"/>
+    <rect x="741" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-05">
+    <rect x="1456" y="930" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1472" y="952" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-05 · F06</text>
+    <text x="1780" y="952" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(1476 972) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 170,40 222.5,200 199.5,200"/>
+    <polygon points="252,40 275,40 222.5,200 199.5,200"/>
+    <rect x="301" y="40" width="23" height="160"/>
+    <rect x="301" y="40" width="112" height="23"/>
+    <rect x="301" y="108.5" width="85.12" height="23"/>
+    <rect x="301" y="177" width="112" height="23"/>
+    <rect x="439" y="40" width="23" height="160"/>
+    <path d="M 450.5 51.5 H 514.69 C 535.39 51.5 535.39 71.35 527.34 84 C 535.39 96.65 535.39 116.5 514.69 116.5 H 462.5" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.26,119.95 500.58,119.95 560.94,200 537.94,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="23" height="160"/>
+    <rect x="741" y="40" width="112" height="23"/>
+    <rect x="741" y="108.5" width="111.12" height="23"/>
+    <rect x="741" y="177" width="112" height="23"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-06">
+    <rect x="1810" y="930" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1826" y="952" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-06 · F06</text>
+    <text x="2134" y="952" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(1830 972) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="85.12" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 72.3 526.84 85.5 C 535.24 98.7 535.24 119 513.64 119 H 465" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,122.6 501,122.6 561.72,200 537.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="112" height="24"/>
+    <rect x="741" y="108" width="111.12" height="24"/>
+    <rect x="741" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-07">
+    <rect x="2164" y="930" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2180" y="952" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-07 · F06</text>
+    <text x="2488" y="952" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(2184 972) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 169,40 222,200 200,200"/>
+    <polygon points="253,40 275,40 222,200 200,200"/>
+    <rect x="301" y="40" width="22" height="160"/>
+    <rect x="301" y="40" width="112" height="22"/>
+    <rect x="301" y="109" width="85.12" height="22"/>
+    <rect x="301" y="178" width="112" height="22"/>
+    <rect x="439" y="40" width="22" height="160"/>
+    <path d="M 450 51 H 515.74 C 535.54 51 535.54 74.9 527.84 87 C 535.54 99.1 535.54 123 515.74 123 H 466" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.68,126.3 500.16,126.3 563.16,200 541.16,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="22" height="160"/>
+    <rect x="741" y="40" width="112" height="22"/>
+    <rect x="741" y="109" width="111.12" height="22"/>
+    <rect x="741" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-08">
+    <rect x="2518" y="930" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2534" y="952" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-08 · F06</text>
+    <text x="2842" y="952" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(2538 972) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 170,40 222.5,200 199.5,200"/>
+    <polygon points="252,40 275,40 222.5,200 199.5,200"/>
+    <rect x="301" y="40" width="23" height="160"/>
+    <rect x="301" y="40" width="112" height="23"/>
+    <rect x="301" y="108.5" width="85.12" height="23"/>
+    <rect x="301" y="177" width="112" height="23"/>
+    <rect x="439" y="40" width="23" height="160"/>
+    <path d="M 450.5 51.5 H 514.69 C 535.39 51.5 535.39 75.85 527.34 88.5 C 535.39 101.15 535.39 125.5 514.69 125.5 H 468.5" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.26,128.95 500.58,128.95 563.94,200 540.94,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="23" height="160"/>
+    <rect x="741" y="40" width="112" height="23"/>
+    <rect x="741" y="108.5" width="111.12" height="23"/>
+    <rect x="741" y="177" width="112" height="23"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-09">
+    <rect x="2872" y="930" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2888" y="952" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-09 · F06</text>
+    <text x="3196" y="952" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(2892 972) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="147,40 171,40 223,200 199,200"/>
+    <polygon points="251,40 275,40 223,200 199,200"/>
+    <rect x="301" y="40" width="24" height="160"/>
+    <rect x="301" y="40" width="112" height="24"/>
+    <rect x="301" y="108" width="85.12" height="24"/>
+    <rect x="301" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 76.8 526.84 90 C 535.24 103.2 535.24 128 513.64 128 H 471" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,131.6 501,131.6 564.72,200 540.72,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="24" height="160"/>
+    <rect x="741" y="40" width="112" height="24"/>
+    <rect x="741" y="108" width="111.12" height="24"/>
+    <rect x="741" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F06-10">
+    <rect x="3226" y="930" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="3242" y="952" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F06-10 · F06</text>
+    <text x="3550" y="952" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Open R</text>
+    <g transform="translate(3246 972) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147,40 169,40 222,200 200,200"/>
+    <polygon points="253,40 275,40 222,200 200,200"/>
+    <rect x="301" y="40" width="22" height="160"/>
+    <rect x="301" y="40" width="112" height="22"/>
+    <rect x="301" y="109" width="85.12" height="22"/>
+    <rect x="301" y="178" width="112" height="22"/>
+    <rect x="439" y="40" width="22" height="160"/>
+    <path d="M 450 51 H 515.74 C 535.54 51 535.54 79.4 527.84 91.5 C 535.54 103.6 535.54 132 515.74 132 H 472" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.68,135.3 500.16,135.3 566.16,200 544.16,200"/>
+    <path d="M 697.92 64 C 686.94 39.2 618.01 40.8 611.3 83.2 C 600.32 113.6 625.94 118.4 654 126.4 C 688.16 136 713.78 147.2 700.36 169.6 C 691.21 198.4 619.84 198.4 607.64 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741" y="40" width="22" height="160"/>
+    <rect x="741" y="40" width="112" height="22"/>
+    <rect x="741" y="109" width="111.12" height="22"/>
+    <rect x="741" y="178" width="112" height="22"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-01">
+    <rect x="40" y="1084" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="56" y="1106" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-01 · F07</text>
+    <text x="364" y="1106" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(60 1126) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="163.44,40 184.44,40 237.94,200 216.94,200"/>
+    <polygon points="270.44,40 291.44,40 237.94,200 216.94,200"/>
+    <rect x="301.44" y="40" width="21" height="160"/>
+    <rect x="301.44" y="40" width="112" height="21"/>
+    <rect x="301.44" y="109.5" width="85.12" height="21"/>
+    <rect x="301.44" y="179" width="112" height="21"/>
+    <rect x="438.44" y="40" width="21" height="160"/>
+    <path d="M 448.94 50.5 H 516.23 C 535.13 50.5 535.13 71.45 527.78 83 C 535.13 94.55 535.13 115.5 516.23 115.5 H 448.94" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.54,118.65 499.18,118.65 561.82,200 540.82,200"/>
+    <path d="M 681.36 64 C 670.38 39.2 601.45 40.8 594.74 83.2 C 583.76 113.6 609.38 118.4 637.44 126.4 C 671.6 136 697.22 147.2 683.8 169.6 C 674.65 198.4 603.28 198.4 591.08 172.8" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="723.44" y="40" width="21" height="160"/>
+    <rect x="723.44" y="40" width="112" height="21"/>
+    <rect x="723.44" y="109.5" width="113.12" height="21"/>
+    <rect x="723.44" y="179" width="112" height="21"/>
+    <rect x="290.44" y="47.56" width="12" height="5.88" rx="2.94"/>
+    <path d="M 549.64 191.18 L 591.08 172.8" fill="none" stroke="currentColor" stroke-width="5.88" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-02">
+    <rect x="394" y="1084" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="410" y="1106" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-02 · F07</text>
+    <text x="718" y="1106" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(414 1126) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="161.44,40 183.44,40 236.44,200 214.44,200"/>
+    <polygon points="267.44,40 289.44,40 236.44,200 214.44,200"/>
+    <rect x="300.44" y="40" width="22" height="160"/>
+    <rect x="300.44" y="40" width="112" height="22"/>
+    <rect x="300.44" y="109" width="85.12" height="22"/>
+    <rect x="300.44" y="178" width="112" height="22"/>
+    <rect x="438.44" y="40" width="22" height="160"/>
+    <path d="M 449.44 51 H 515.18 C 534.98 51 534.98 70.9 527.28 83 C 534.98 95.1 534.98 115 515.18 115 H 449.44" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.12,118.3 499.6,118.3 561.6,200 539.6,200"/>
+    <path d="M 682.16 64 C 671.18 39.2 602.25 40.8 595.54 83.2 C 584.56 113.6 610.18 118.4 638.24 126.4 C 672.4 136 698.02 147.2 684.6 169.6 C 675.45 198.4 604.08 198.4 591.88 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="725.44" y="40" width="22" height="160"/>
+    <rect x="725.44" y="40" width="112" height="22"/>
+    <rect x="725.44" y="109" width="113.12" height="22"/>
+    <rect x="725.44" y="178" width="112" height="22"/>
+    <rect x="288.44" y="47.92" width="13" height="6.16" rx="3.08"/>
+    <path d="M 548.84 190.76 L 591.88 172.8" fill="none" stroke="currentColor" stroke-width="6.16" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-03">
+    <rect x="748" y="1084" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="764" y="1106" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-03 · F07</text>
+    <text x="1072" y="1106" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(768 1126) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="159.44,40 182.44,40 234.94,200 211.94,200"/>
+    <polygon points="264.44,40 287.44,40 234.94,200 211.94,200"/>
+    <rect x="299.44" y="40" width="23" height="160"/>
+    <rect x="299.44" y="40" width="112" height="23"/>
+    <rect x="299.44" y="108.5" width="85.12" height="23"/>
+    <rect x="299.44" y="177" width="112" height="23"/>
+    <rect x="438.44" y="40" width="23" height="160"/>
+    <path d="M 449.94 51.5 H 514.13 C 534.83 51.5 534.83 70.35 526.78 83 C 534.83 95.65 534.83 114.5 514.13 114.5 H 449.94" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.7,117.95 500.02,117.95 561.38,200 538.38,200"/>
+    <path d="M 682.96 64 C 671.98 39.2 603.05 40.8 596.34 83.2 C 585.36 113.6 610.98 118.4 639.04 126.4 C 673.2 136 698.82 147.2 685.4 169.6 C 676.25 198.4 604.88 198.4 592.68 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="727.44" y="40" width="23" height="160"/>
+    <rect x="727.44" y="40" width="112" height="23"/>
+    <rect x="727.44" y="108.5" width="113.12" height="23"/>
+    <rect x="727.44" y="177" width="112" height="23"/>
+    <rect x="286.44" y="48.28" width="14" height="6.44" rx="3.22"/>
+    <path d="M 548.04 190.34 L 592.68 172.8" fill="none" stroke="currentColor" stroke-width="6.44" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-04">
+    <rect x="1102" y="1084" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1118" y="1106" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-04 · F07</text>
+    <text x="1426" y="1106" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(1122 1126) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="157.44,40 181.44,40 233.44,200 209.44,200"/>
+    <polygon points="261.44,40 285.44,40 233.44,200 209.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="438.44" y="40" width="24" height="160"/>
+    <path d="M 450.44 52 H 513.08 C 534.68 52 534.68 69.8 526.28 83 C 534.68 96.2 534.68 114 513.08 114 H 450.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.28,117.6 500.44,117.6 561.16,200 537.16,200"/>
+    <path d="M 683.76 64 C 672.78 39.2 603.85 40.8 597.14 83.2 C 586.16 113.6 611.78 118.4 639.84 126.4 C 674 136 699.62 147.2 686.2 169.6 C 677.05 198.4 605.68 198.4 593.48 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="729.44" y="40" width="24" height="160"/>
+    <rect x="729.44" y="40" width="112" height="24"/>
+    <rect x="729.44" y="108" width="113.12" height="24"/>
+    <rect x="729.44" y="176" width="112" height="24"/>
+    <rect x="284.44" y="48.64" width="15" height="6.72" rx="3.36"/>
+    <path d="M 547.24 189.92 L 593.48 172.8" fill="none" stroke="currentColor" stroke-width="6.72" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-05">
+    <rect x="1456" y="1084" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1472" y="1106" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-05 · F07</text>
+    <text x="1780" y="1106" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(1476 1126) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="155.44,40 176.44,40 229.94,200 208.94,200"/>
+    <polygon points="262.44,40 283.44,40 229.94,200 208.94,200"/>
+    <rect x="297.44" y="40" width="21" height="160"/>
+    <rect x="297.44" y="40" width="112" height="21"/>
+    <rect x="297.44" y="109.5" width="85.12" height="21"/>
+    <rect x="297.44" y="179" width="112" height="21"/>
+    <rect x="438.44" y="40" width="21" height="160"/>
+    <path d="M 448.94 50.5 H 516.23 C 535.13 50.5 535.13 71.45 527.78 83 C 535.13 94.55 535.13 115.5 516.23 115.5 H 448.94" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.54,118.65 499.18,118.65 561.82,200 540.82,200"/>
+    <path d="M 684.56 64 C 673.58 39.2 604.65 40.8 597.94 83.2 C 586.96 113.6 612.58 118.4 640.64 126.4 C 674.8 136 700.42 147.2 687 169.6 C 677.85 198.4 606.48 198.4 594.28 172.8" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="731.44" y="40" width="21" height="160"/>
+    <rect x="731.44" y="40" width="112" height="21"/>
+    <rect x="731.44" y="109.5" width="113.12" height="21"/>
+    <rect x="731.44" y="179" width="112" height="21"/>
+    <rect x="282.44" y="47.56" width="16" height="5.88" rx="2.94"/>
+    <path d="M 549.64 191.18 L 594.28 172.8" fill="none" stroke="currentColor" stroke-width="5.88" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-06">
+    <rect x="1810" y="1084" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1826" y="1106" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-06 · F07</text>
+    <text x="2134" y="1106" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(1830 1126) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="153.44,40 175.44,40 228.44,200 206.44,200"/>
+    <polygon points="259.44,40 281.44,40 228.44,200 206.44,200"/>
+    <rect x="296.44" y="40" width="22" height="160"/>
+    <rect x="296.44" y="40" width="112" height="22"/>
+    <rect x="296.44" y="109" width="85.12" height="22"/>
+    <rect x="296.44" y="178" width="112" height="22"/>
+    <rect x="438.44" y="40" width="22" height="160"/>
+    <path d="M 449.44 51 H 515.18 C 534.98 51 534.98 70.9 527.28 83 C 534.98 95.1 534.98 115 515.18 115 H 449.44" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.12,118.3 499.6,118.3 561.6,200 539.6,200"/>
+    <path d="M 685.36 64 C 674.38 39.2 605.45 40.8 598.74 83.2 C 587.76 113.6 613.38 118.4 641.44 126.4 C 675.6 136 701.22 147.2 687.8 169.6 C 678.65 198.4 607.28 198.4 595.08 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="733.44" y="40" width="22" height="160"/>
+    <rect x="733.44" y="40" width="112" height="22"/>
+    <rect x="733.44" y="109" width="113.12" height="22"/>
+    <rect x="733.44" y="178" width="112" height="22"/>
+    <rect x="280.44" y="47.92" width="17" height="6.16" rx="3.08"/>
+    <path d="M 548.84 190.76 L 595.08 172.8" fill="none" stroke="currentColor" stroke-width="6.16" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-07">
+    <rect x="2164" y="1084" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2180" y="1106" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-07 · F07</text>
+    <text x="2488" y="1106" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(2184 1126) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="151.44,40 174.44,40 226.94,200 203.94,200"/>
+    <polygon points="256.44,40 279.44,40 226.94,200 203.94,200"/>
+    <rect x="295.44" y="40" width="23" height="160"/>
+    <rect x="295.44" y="40" width="112" height="23"/>
+    <rect x="295.44" y="108.5" width="85.12" height="23"/>
+    <rect x="295.44" y="177" width="112" height="23"/>
+    <rect x="438.44" y="40" width="23" height="160"/>
+    <path d="M 449.94 51.5 H 514.13 C 534.83 51.5 534.83 70.35 526.78 83 C 534.83 95.65 534.83 114.5 514.13 114.5 H 449.94" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.7,117.95 500.02,117.95 561.38,200 538.38,200"/>
+    <path d="M 686.16 64 C 675.18 39.2 606.25 40.8 599.54 83.2 C 588.56 113.6 614.18 118.4 642.24 126.4 C 676.4 136 702.02 147.2 688.6 169.6 C 679.45 198.4 608.08 198.4 595.88 172.8" fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="735.44" y="40" width="23" height="160"/>
+    <rect x="735.44" y="40" width="112" height="23"/>
+    <rect x="735.44" y="108.5" width="113.12" height="23"/>
+    <rect x="735.44" y="177" width="112" height="23"/>
+    <rect x="278.44" y="48.28" width="18" height="6.44" rx="3.22"/>
+    <path d="M 548.04 190.34 L 595.88 172.8" fill="none" stroke="currentColor" stroke-width="6.44" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-08">
+    <rect x="2518" y="1084" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2534" y="1106" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-08 · F07</text>
+    <text x="2842" y="1106" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(2538 1126) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="149.44,40 173.44,40 225.44,200 201.44,200"/>
+    <polygon points="253.44,40 277.44,40 225.44,200 201.44,200"/>
+    <rect x="294.44" y="40" width="24" height="160"/>
+    <rect x="294.44" y="40" width="112" height="24"/>
+    <rect x="294.44" y="108" width="85.12" height="24"/>
+    <rect x="294.44" y="176" width="112" height="24"/>
+    <rect x="438.44" y="40" width="24" height="160"/>
+    <path d="M 450.44 52 H 513.08 C 534.68 52 534.68 69.8 526.28 83 C 534.68 96.2 534.68 114 513.08 114 H 450.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.28,117.6 500.44,117.6 561.16,200 537.16,200"/>
+    <path d="M 686.96 64 C 675.98 39.2 607.05 40.8 600.34 83.2 C 589.36 113.6 614.98 118.4 643.04 126.4 C 677.2 136 702.82 147.2 689.4 169.6 C 680.25 198.4 608.88 198.4 596.68 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="737.44" y="40" width="24" height="160"/>
+    <rect x="737.44" y="40" width="112" height="24"/>
+    <rect x="737.44" y="108" width="113.12" height="24"/>
+    <rect x="737.44" y="176" width="112" height="24"/>
+    <rect x="276.44" y="48.64" width="19" height="6.72" rx="3.36"/>
+    <path d="M 547.24 189.92 L 596.68 172.8" fill="none" stroke="currentColor" stroke-width="6.72" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-09">
+    <rect x="2872" y="1084" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2888" y="1106" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-09 · F07</text>
+    <text x="3196" y="1106" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(2892 1126) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="147.44,40 168.44,40 221.94,200 200.94,200"/>
+    <polygon points="254.44,40 275.44,40 221.94,200 200.94,200"/>
+    <rect x="293.44" y="40" width="21" height="160"/>
+    <rect x="293.44" y="40" width="112" height="21"/>
+    <rect x="293.44" y="109.5" width="85.12" height="21"/>
+    <rect x="293.44" y="179" width="112" height="21"/>
+    <rect x="438.44" y="40" width="21" height="160"/>
+    <path d="M 448.94 50.5 H 516.23 C 535.13 50.5 535.13 71.45 527.78 83 C 535.13 94.55 535.13 115.5 516.23 115.5 H 448.94" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.54,118.65 499.18,118.65 561.82,200 540.82,200"/>
+    <path d="M 687.76 64 C 676.78 39.2 607.85 40.8 601.14 83.2 C 590.16 113.6 615.78 118.4 643.84 126.4 C 678 136 703.62 147.2 690.2 169.6 C 681.05 198.4 609.68 198.4 597.48 172.8" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.44" y="40" width="21" height="160"/>
+    <rect x="739.44" y="40" width="112" height="21"/>
+    <rect x="739.44" y="109.5" width="113.12" height="21"/>
+    <rect x="739.44" y="179" width="112" height="21"/>
+    <rect x="274.44" y="47.56" width="20" height="5.88" rx="2.94"/>
+    <path d="M 549.64 191.18 L 597.48 172.8" fill="none" stroke="currentColor" stroke-width="5.88" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F07-10">
+    <rect x="3226" y="1084" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="3242" y="1106" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F07-10 · F07</text>
+    <text x="3550" y="1106" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Linked Pairs</text>
+    <g transform="translate(3246 1126) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="145.44,40 167.44,40 220.44,200 198.44,200"/>
+    <polygon points="251.44,40 273.44,40 220.44,200 198.44,200"/>
+    <rect x="292.44" y="40" width="22" height="160"/>
+    <rect x="292.44" y="40" width="112" height="22"/>
+    <rect x="292.44" y="109" width="85.12" height="22"/>
+    <rect x="292.44" y="178" width="112" height="22"/>
+    <rect x="438.44" y="40" width="22" height="160"/>
+    <path d="M 449.44 51 H 515.18 C 534.98 51 534.98 70.9 527.28 83 C 534.98 95.1 534.98 115 515.18 115 H 449.44" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="481.12,118.3 499.6,118.3 561.6,200 539.6,200"/>
+    <path d="M 688.56 64 C 677.58 39.2 608.65 40.8 601.94 83.2 C 590.96 113.6 616.58 118.4 644.64 126.4 C 678.8 136 704.42 147.2 691 169.6 C 681.85 198.4 610.48 198.4 598.28 172.8" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="22" height="160"/>
+    <rect x="741.44" y="40" width="112" height="22"/>
+    <rect x="741.44" y="109" width="113.12" height="22"/>
+    <rect x="741.44" y="178" width="112" height="22"/>
+    <rect x="272.44" y="47.92" width="21" height="6.16" rx="3.08"/>
+    <path d="M 548.84 190.76 L 598.28 172.8" fill="none" stroke="currentColor" stroke-width="6.16" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-01">
+    <rect x="40" y="1238" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="56" y="1260" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-01 · F08</text>
+    <text x="364" y="1260" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(60 1280) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="145,40 169,40 221,200 197,200"/>
+    <polygon points="249,40 273,40 221,200 197,200"/>
+    <rect x="300" y="40" width="24" height="160"/>
+    <rect x="300" y="40" width="112" height="24"/>
+    <rect x="300" y="108" width="78.4" height="24"/>
+    <rect x="300" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 698.92 64 C 687.94 39.2 619.01 40.8 612.3 83.2 C 601.32 113.6 626.94 118.4 655 126.4 C 689.16 136 714.78 147.2 701.36 169.6 C 692.21 198.4 620.84 198.4 608.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="743" y="40" width="24" height="160"/>
+    <rect x="743" y="40" width="112" height="24"/>
+    <polygon points="743,108 841.4,108 843.4,120 841.4,132 743,132"/>
+    <rect x="743" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-02">
+    <rect x="394" y="1238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="410" y="1260" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-02 · F08</text>
+    <text x="718" y="1260" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(414 1280) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="145,40 169,40 221,200 197,200"/>
+    <polygon points="249,40 273,40 221,200 197,200"/>
+    <rect x="300" y="40" width="24" height="160"/>
+    <rect x="300" y="40" width="112" height="24"/>
+    <rect x="300" y="108" width="80.42" height="24"/>
+    <rect x="300" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 698.92 64 C 687.94 39.2 619.01 40.8 612.3 83.2 C 601.32 113.6 626.94 118.4 655 126.4 C 689.16 136 714.78 147.2 701.36 169.6 C 692.21 198.4 620.84 198.4 608.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="743" y="40" width="24" height="160"/>
+    <rect x="743" y="40" width="112" height="24"/>
+    <polygon points="743,108 845.42,108 848.42,120 845.42,132 743,132"/>
+    <rect x="743" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-03">
+    <rect x="748" y="1238" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="764" y="1260" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-03 · F08</text>
+    <text x="1072" y="1260" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(768 1280) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="145,40 169,40 221,200 197,200"/>
+    <polygon points="249,40 273,40 221,200 197,200"/>
+    <rect x="300" y="40" width="24" height="160"/>
+    <rect x="300" y="40" width="112" height="24"/>
+    <rect x="300" y="108" width="82.43" height="24"/>
+    <rect x="300" y="176" width="112" height="24"/>
+    <rect x="439" y="40" width="24" height="160"/>
+    <path d="M 451 52 H 513.64 C 535.24 52 535.24 69.8 526.84 83 C 535.24 96.2 535.24 114 513.64 114 H 451" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.84,117.6 501,117.6 561.72,200 537.72,200"/>
+    <path d="M 698.92 64 C 687.94 39.2 619.01 40.8 612.3 83.2 C 601.32 113.6 626.94 118.4 655 126.4 C 689.16 136 714.78 147.2 701.36 169.6 C 692.21 198.4 620.84 198.4 608.64 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="743" y="40" width="24" height="160"/>
+    <rect x="743" y="40" width="112" height="24"/>
+    <polygon points="743,108 849.43,108 853.43,120 849.43,132 743,132"/>
+    <rect x="743" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-04">
+    <rect x="1102" y="1238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1118" y="1260" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-04 · F08</text>
+    <text x="1426" y="1260" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(1122 1280) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143.28,40 167.28,40 219.28,200 195.28,200"/>
+    <polygon points="247.28,40 271.28,40 219.28,200 195.28,200"/>
+    <rect x="298.28" y="40" width="24" height="160"/>
+    <rect x="298.28" y="40" width="112" height="24"/>
+    <rect x="298.28" y="108" width="84.45" height="24"/>
+    <rect x="298.28" y="176" width="112" height="24"/>
+    <rect x="437.28" y="40" width="24" height="160"/>
+    <path d="M 449.28 52 H 511.92 C 533.52 52 533.52 69.8 525.12 83 C 533.52 96.2 533.52 114 511.92 114 H 449.28" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.11,117.6 499.27,117.6 560,200 536,200"/>
+    <path d="M 697.2 64 C 686.22 39.2 617.29 40.8 610.58 83.2 C 599.6 113.6 625.22 118.4 653.28 126.4 C 687.44 136 713.06 147.2 699.64 169.6 C 690.49 198.4 619.12 198.4 606.92 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.28" y="40" width="24" height="160"/>
+    <rect x="741.28" y="40" width="112" height="24"/>
+    <polygon points="741.28,108 851.72,108 856.72,120 851.72,132 741.28,132"/>
+    <rect x="741.28" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-05">
+    <rect x="1456" y="1238" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1472" y="1260" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-05 · F08</text>
+    <text x="1780" y="1260" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(1476 1280) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="140.77,40 164.77,40 216.77,200 192.77,200"/>
+    <polygon points="244.77,40 268.77,40 216.77,200 192.77,200"/>
+    <rect x="295.77" y="40" width="24" height="160"/>
+    <rect x="295.77" y="40" width="112" height="24"/>
+    <rect x="295.77" y="108" width="86.46" height="24"/>
+    <rect x="295.77" y="176" width="112" height="24"/>
+    <rect x="434.77" y="40" width="24" height="160"/>
+    <path d="M 446.77 52 H 509.41 C 531.01 52 531.01 69.8 522.61 83 C 531.01 96.2 531.01 114 509.41 114 H 446.77" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="476.6,117.6 496.76,117.6 557.49,200 533.49,200"/>
+    <path d="M 694.69 64 C 683.71 39.2 614.78 40.8 608.07 83.2 C 597.09 113.6 622.71 118.4 650.77 126.4 C 684.93 136 710.55 147.2 697.13 169.6 C 687.98 198.4 616.61 198.4 604.41 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="738.77" y="40" width="24" height="160"/>
+    <rect x="738.77" y="40" width="112" height="24"/>
+    <polygon points="738.77,108 853.23,108 859.23,120 853.23,132 738.77,132"/>
+    <rect x="738.77" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-06">
+    <rect x="1810" y="1238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1826" y="1260" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-06 · F08</text>
+    <text x="2134" y="1260" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(1830 1280) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="133.76,40 157.76,40 209.76,200 185.76,200"/>
+    <polygon points="237.76,40 261.76,40 209.76,200 185.76,200"/>
+    <rect x="288.76" y="40" width="24" height="160"/>
+    <rect x="288.76" y="40" width="112" height="24"/>
+    <rect x="288.76" y="108" width="88.48" height="24"/>
+    <rect x="288.76" y="176" width="112" height="24"/>
+    <rect x="427.76" y="40" width="24" height="160"/>
+    <path d="M 439.76 52 H 502.4 C 524 52 524 69.8 515.6 83 C 524 96.2 524 114 502.4 114 H 439.76" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="469.6,117.6 489.76,117.6 550.48,200 526.48,200"/>
+    <path d="M 687.68 64 C 676.7 39.2 607.77 40.8 601.06 83.2 C 590.08 113.6 615.7 118.4 643.76 126.4 C 677.92 136 703.54 147.2 690.12 169.6 C 680.97 198.4 609.6 198.4 597.4 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="731.76" y="40" width="24" height="160"/>
+    <rect x="731.76" y="40" width="112" height="24"/>
+    <rect x="731.76" y="108" width="88.48" height="24"/>
+    <polygon points="829.24,108 859.24,108 866.24,120 859.24,132 829.24,132"/>
+    <rect x="731.76" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-07">
+    <rect x="2164" y="1238" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2180" y="1260" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-07 · F08</text>
+    <text x="2488" y="1260" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(2184 1280) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="130.75,40 154.75,40 206.75,200 182.75,200"/>
+    <polygon points="234.75,40 258.75,40 206.75,200 182.75,200"/>
+    <rect x="285.75" y="40" width="24" height="160"/>
+    <rect x="285.75" y="40" width="112" height="24"/>
+    <rect x="285.75" y="108" width="90.5" height="24"/>
+    <rect x="285.75" y="176" width="112" height="24"/>
+    <rect x="424.75" y="40" width="24" height="160"/>
+    <path d="M 436.75 52 H 499.39 C 520.99 52 520.99 69.8 512.59 83 C 520.99 96.2 520.99 114 499.39 114 H 436.75" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="466.59,117.6 486.75,117.6 547.47,200 523.47,200"/>
+    <path d="M 684.67 64 C 673.69 39.2 604.76 40.8 598.05 83.2 C 587.07 113.6 612.69 118.4 640.75 126.4 C 674.91 136 700.53 147.2 687.11 169.6 C 677.96 198.4 606.59 198.4 594.39 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="728.75" y="40" width="24" height="160"/>
+    <rect x="728.75" y="40" width="112" height="24"/>
+    <rect x="728.75" y="108" width="90.5" height="24"/>
+    <polygon points="829.25,108 861.25,108 869.25,120 861.25,132 829.25,132"/>
+    <rect x="728.75" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-08">
+    <rect x="2518" y="1238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2534" y="1260" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-08 · F08</text>
+    <text x="2842" y="1260" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(2538 1280) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="127.74,40 151.74,40 203.74,200 179.74,200"/>
+    <polygon points="231.74,40 255.74,40 203.74,200 179.74,200"/>
+    <rect x="282.74" y="40" width="24" height="160"/>
+    <rect x="282.74" y="40" width="112" height="24"/>
+    <rect x="282.74" y="108" width="92.51" height="24"/>
+    <rect x="282.74" y="176" width="112" height="24"/>
+    <rect x="421.74" y="40" width="24" height="160"/>
+    <path d="M 433.74 52 H 496.38 C 517.98 52 517.98 69.8 509.58 83 C 517.98 96.2 517.98 114 496.38 114 H 433.74" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="463.58,117.6 483.74,117.6 544.46,200 520.46,200"/>
+    <path d="M 681.66 64 C 670.68 39.2 601.75 40.8 595.04 83.2 C 584.06 113.6 609.68 118.4 637.74 126.4 C 671.9 136 697.52 147.2 684.1 169.6 C 674.95 198.4 603.58 198.4 591.38 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="725.74" y="40" width="24" height="160"/>
+    <rect x="725.74" y="40" width="112" height="24"/>
+    <rect x="725.74" y="108" width="92.51" height="24"/>
+    <polygon points="829.26,108 863.26,108 872.26,120 863.26,132 829.26,132"/>
+    <rect x="725.74" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-09">
+    <rect x="2872" y="1238" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2888" y="1260" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-09 · F08</text>
+    <text x="3196" y="1260" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(2892 1280) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="124.74,40 148.74,40 200.74,200 176.74,200"/>
+    <polygon points="228.74,40 252.74,40 200.74,200 176.74,200"/>
+    <rect x="279.74" y="40" width="24" height="160"/>
+    <rect x="279.74" y="40" width="112" height="24"/>
+    <rect x="279.74" y="108" width="94.53" height="24"/>
+    <rect x="279.74" y="176" width="112" height="24"/>
+    <rect x="418.74" y="40" width="24" height="160"/>
+    <path d="M 430.74 52 H 493.38 C 514.98 52 514.98 69.8 506.58 83 C 514.98 96.2 514.98 114 493.38 114 H 430.74" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="460.57,117.6 480.73,117.6 541.46,200 517.46,200"/>
+    <path d="M 678.66 64 C 667.68 39.2 598.75 40.8 592.04 83.2 C 581.06 113.6 606.68 118.4 634.74 126.4 C 668.9 136 694.52 147.2 681.1 169.6 C 671.95 198.4 600.58 198.4 588.38 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="722.74" y="40" width="24" height="160"/>
+    <rect x="722.74" y="40" width="112" height="24"/>
+    <rect x="722.74" y="108" width="94.53" height="24"/>
+    <polygon points="829.26,108 865.26,108 875.26,120 865.26,132 829.26,132"/>
+    <rect x="722.74" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F08-10">
+    <rect x="3226" y="1238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="3242" y="1260" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F08-10 · F08</text>
+    <text x="3550" y="1260" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Single Horizon Cut</text>
+    <g transform="translate(3246 1280) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="121.73,40 145.73,40 197.73,200 173.73,200"/>
+    <polygon points="225.73,40 249.73,40 197.73,200 173.73,200"/>
+    <rect x="276.73" y="40" width="24" height="160"/>
+    <rect x="276.73" y="40" width="112" height="24"/>
+    <rect x="276.73" y="108" width="96.54" height="24"/>
+    <rect x="276.73" y="176" width="112" height="24"/>
+    <rect x="415.73" y="40" width="24" height="160"/>
+    <path d="M 427.73 52 H 490.37 C 511.97 52 511.97 69.8 503.57 83 C 511.97 96.2 511.97 114 490.37 114 H 427.73" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="457.56,117.6 477.72,117.6 538.45,200 514.45,200"/>
+    <path d="M 675.65 64 C 664.67 39.2 595.74 40.8 589.03 83.2 C 578.05 113.6 603.67 118.4 631.73 126.4 C 665.89 136 691.51 147.2 678.09 169.6 C 668.94 198.4 597.57 198.4 585.37 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="719.73" y="40" width="24" height="160"/>
+    <rect x="719.73" y="40" width="112" height="24"/>
+    <rect x="719.73" y="108" width="96.54" height="24"/>
+    <polygon points="829.27,108 867.27,108 878.27,120 867.27,132 829.27,132"/>
+    <rect x="719.73" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-01">
+    <rect x="40" y="1392" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="56" y="1414" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-01 · F09</text>
+    <text x="364" y="1414" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(60 1434) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="155,40 179,40 209,200 185,200"/>
+    <polygon points="243,40 267,40 209,200 185,200"/>
+    <rect x="294" y="40" width="24" height="160"/>
+    <rect x="294" y="40" width="112" height="24"/>
+    <rect x="294" y="108" width="85.12" height="24"/>
+    <rect x="294" y="176" width="112" height="24"/>
+    <rect x="433" y="40" width="24" height="160"/>
+    <path d="M 445 52 H 507.64 C 529.24 52 529.24 69.8 520.84 83 C 529.24 96.2 529.24 114 507.64 114 H 445" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="474.84,117.6 495,117.6 555.72,200 531.72,200"/>
+    <path d="M 689.48 64 C 678.86 39.2 612.19 40.8 605.7 83.2 C 595.08 113.6 619.86 118.4 647 126.4 C 680.04 136 704.82 147.2 691.84 169.6 C 682.99 198.4 613.96 198.4 602.16 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="733" y="40" width="24" height="160"/>
+    <rect x="733" y="40" width="112" height="24"/>
+    <rect x="733" y="108" width="109.12" height="24"/>
+    <rect x="733" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-02">
+    <rect x="394" y="1392" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="410" y="1414" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-02 · F09</text>
+    <text x="718" y="1414" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(414 1434) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="150.94,40 174.94,40 210.44,200 186.44,200"/>
+    <polygon points="243.94,40 267.94,40 210.44,200 186.44,200"/>
+    <rect x="294.94" y="40" width="24" height="160"/>
+    <rect x="294.94" y="40" width="112" height="24"/>
+    <rect x="294.94" y="108" width="85.12" height="24"/>
+    <rect x="294.94" y="176" width="112" height="24"/>
+    <rect x="433.94" y="40" width="24" height="160"/>
+    <path d="M 445.94 52 H 508.58 C 530.18 52 530.18 69.8 521.78 83 C 530.18 96.2 530.18 114 508.58 114 H 445.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="475.78,117.6 495.94,117.6 556.66,200 532.66,200"/>
+    <path d="M 693 64 C 682.11 39.2 613.75 40.8 607.09 83.2 C 596.2 113.6 621.61 118.4 649.44 126.4 C 683.32 136 708.73 147.2 695.42 169.6 C 686.35 198.4 615.56 198.4 603.46 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="736.94" y="40" width="24" height="160"/>
+    <rect x="736.94" y="40" width="112" height="24"/>
+    <rect x="736.94" y="108" width="112.12" height="24"/>
+    <rect x="736.94" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-03">
+    <rect x="748" y="1392" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="764" y="1414" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-03 · F09</text>
+    <text x="1072" y="1414" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(768 1434) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="145.44,40 169.44,40 210.44,200 186.44,200"/>
+    <polygon points="243.44,40 267.44,40 210.44,200 186.44,200"/>
+    <rect x="294.44" y="40" width="24" height="160"/>
+    <rect x="294.44" y="40" width="112" height="24"/>
+    <rect x="294.44" y="108" width="85.12" height="24"/>
+    <rect x="294.44" y="176" width="112" height="24"/>
+    <rect x="433.44" y="40" width="24" height="160"/>
+    <path d="M 445.44 52 H 508.08 C 529.68 52 529.68 69.8 521.28 83 C 529.68 96.2 529.68 114 508.08 114 H 445.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="475.28,117.6 495.44,117.6 556.16,200 532.16,200"/>
+    <path d="M 695.08 64 C 683.92 39.2 613.86 40.8 607.04 83.2 C 595.88 113.6 621.92 118.4 650.44 126.4 C 685.16 136 711.2 147.2 697.56 169.6 C 688.26 198.4 615.72 198.4 603.32 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.44" y="40" width="24" height="160"/>
+    <rect x="739.44" y="40" width="112" height="24"/>
+    <rect x="739.44" y="108" width="115.12" height="24"/>
+    <rect x="739.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-04">
+    <rect x="1102" y="1392" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1118" y="1414" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-04 · F09</text>
+    <text x="1426" y="1414" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(1122 1434) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="139.94,40 163.94,40 210.44,200 186.44,200"/>
+    <polygon points="242.94,40 266.94,40 210.44,200 186.44,200"/>
+    <rect x="293.94" y="40" width="24" height="160"/>
+    <rect x="293.94" y="40" width="112" height="24"/>
+    <rect x="293.94" y="108" width="85.12" height="24"/>
+    <rect x="293.94" y="176" width="112" height="24"/>
+    <rect x="432.94" y="40" width="24" height="160"/>
+    <path d="M 444.94 52 H 507.58 C 529.18 52 529.18 69.8 520.78 83 C 529.18 96.2 529.18 114 507.58 114 H 444.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="474.78,117.6 494.94,117.6 555.66,200 531.66,200"/>
+    <path d="M 697.16 64 C 685.73 39.2 613.98 40.8 606.99 83.2 C 595.56 113.6 622.23 118.4 651.44 126.4 C 687 136 713.67 147.2 699.7 169.6 C 690.18 198.4 615.88 198.4 603.18 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.94" y="40" width="24" height="160"/>
+    <rect x="741.94" y="40" width="112" height="24"/>
+    <rect x="741.94" y="108" width="118.12" height="24"/>
+    <rect x="741.94" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-05">
+    <rect x="1456" y="1392" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1472" y="1414" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-05 · F09</text>
+    <text x="1780" y="1414" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(1476 1434) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="140.44,40 164.44,40 216.44,200 192.44,200"/>
+    <polygon points="248.44,40 272.44,40 216.44,200 192.44,200"/>
+    <rect x="299.44" y="40" width="24" height="160"/>
+    <rect x="299.44" y="40" width="112" height="24"/>
+    <rect x="299.44" y="108" width="85.12" height="24"/>
+    <rect x="299.44" y="176" width="112" height="24"/>
+    <rect x="438.44" y="40" width="24" height="160"/>
+    <path d="M 450.44 52 H 513.08 C 534.68 52 534.68 69.8 526.28 83 C 534.68 96.2 534.68 114 513.08 114 H 450.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.28,117.6 500.44,117.6 561.16,200 537.16,200"/>
+    <path d="M 694.92 64 C 684.3 39.2 617.63 40.8 611.14 83.2 C 600.52 113.6 625.3 118.4 652.44 126.4 C 685.48 136 710.26 147.2 697.28 169.6 C 688.43 198.4 619.4 198.4 607.6 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="738.44" y="40" width="24" height="160"/>
+    <rect x="738.44" y="40" width="112" height="24"/>
+    <rect x="738.44" y="108" width="121.12" height="24"/>
+    <rect x="738.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-06">
+    <rect x="1810" y="1392" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1826" y="1414" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-06 · F09</text>
+    <text x="2134" y="1414" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(1830 1434) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="134.94,40 158.94,40 216.44,200 192.44,200"/>
+    <polygon points="247.94,40 271.94,40 216.44,200 192.44,200"/>
+    <rect x="298.94" y="40" width="24" height="160"/>
+    <rect x="298.94" y="40" width="112" height="24"/>
+    <rect x="298.94" y="108" width="85.12" height="24"/>
+    <rect x="298.94" y="176" width="112" height="24"/>
+    <rect x="437.94" y="40" width="24" height="160"/>
+    <path d="M 449.94 52 H 512.58 C 534.18 52 534.18 69.8 525.78 83 C 534.18 96.2 534.18 114 512.58 114 H 449.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.78,117.6 499.94,117.6 560.66,200 536.66,200"/>
+    <path d="M 697 64 C 686.11 39.2 617.75 40.8 611.09 83.2 C 600.2 113.6 625.61 118.4 653.44 126.4 C 687.32 136 712.73 147.2 699.42 169.6 C 690.35 198.4 619.56 198.4 607.46 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="740.94" y="40" width="24" height="160"/>
+    <rect x="740.94" y="40" width="112" height="24"/>
+    <rect x="740.94" y="108" width="124.12" height="24"/>
+    <rect x="740.94" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-07">
+    <rect x="2164" y="1392" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2180" y="1414" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-07 · F09</text>
+    <text x="2488" y="1414" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(2184 1434) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="129.44,40 153.44,40 216.44,200 192.44,200"/>
+    <polygon points="247.44,40 271.44,40 216.44,200 192.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 699.08 64 C 687.92 39.2 617.86 40.8 611.04 83.2 C 599.88 113.6 625.92 118.4 654.44 126.4 C 689.16 136 715.2 147.2 701.56 169.6 C 692.26 198.4 619.72 198.4 607.32 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="743.44" y="40" width="24" height="160"/>
+    <rect x="743.44" y="40" width="112" height="24"/>
+    <rect x="743.44" y="108" width="127.12" height="24"/>
+    <rect x="743.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-08">
+    <rect x="2518" y="1392" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2534" y="1414" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-08 · F09</text>
+    <text x="2842" y="1414" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(2538 1434) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="123.94,40 147.94,40 216.44,200 192.44,200"/>
+    <polygon points="246.94,40 270.94,40 216.44,200 192.44,200"/>
+    <rect x="297.94" y="40" width="24" height="160"/>
+    <rect x="297.94" y="40" width="112" height="24"/>
+    <rect x="297.94" y="108" width="85.12" height="24"/>
+    <rect x="297.94" y="176" width="112" height="24"/>
+    <rect x="436.94" y="40" width="24" height="160"/>
+    <path d="M 448.94 52 H 511.58 C 533.18 52 533.18 69.8 524.78 83 C 533.18 96.2 533.18 114 511.58 114 H 448.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="478.78,117.6 498.94,117.6 559.66,200 535.66,200"/>
+    <path d="M 701.16 64 C 689.73 39.2 617.98 40.8 610.99 83.2 C 599.56 113.6 626.23 118.4 655.44 126.4 C 691 136 717.67 147.2 703.7 169.6 C 694.18 198.4 619.88 198.4 607.18 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="745.94" y="40" width="24" height="160"/>
+    <rect x="745.94" y="40" width="112" height="24"/>
+    <rect x="745.94" y="108" width="130.12" height="24"/>
+    <rect x="745.94" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-09">
+    <rect x="2872" y="1392" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2888" y="1414" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-09 · F09</text>
+    <text x="3196" y="1414" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(2892 1434) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="124.44,40 148.44,40 222.44,200 198.44,200"/>
+    <polygon points="252.44,40 276.44,40 222.44,200 198.44,200"/>
+    <rect x="303.44" y="40" width="24" height="160"/>
+    <rect x="303.44" y="40" width="112" height="24"/>
+    <rect x="303.44" y="108" width="85.12" height="24"/>
+    <rect x="303.44" y="176" width="112" height="24"/>
+    <rect x="442.44" y="40" width="24" height="160"/>
+    <path d="M 454.44 52 H 517.08 C 538.68 52 538.68 69.8 530.28 83 C 538.68 96.2 538.68 114 517.08 114 H 454.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="484.28,117.6 504.44,117.6 565.16,200 541.16,200"/>
+    <path d="M 698.92 64 C 688.3 39.2 621.63 40.8 615.14 83.2 C 604.52 113.6 629.3 118.4 656.44 126.4 C 689.48 136 714.26 147.2 701.28 169.6 C 692.43 198.4 623.4 198.4 611.6 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="742.44" y="40" width="24" height="160"/>
+    <rect x="742.44" y="40" width="112" height="24"/>
+    <rect x="742.44" y="108" width="133.12" height="24"/>
+    <rect x="742.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F09-10">
+    <rect x="3226" y="1392" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="3242" y="1414" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F09-10 · F09</text>
+    <text x="3550" y="1414" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Agency V</text>
+    <g transform="translate(3246 1434) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="118.94,40 142.94,40 222.44,200 198.44,200"/>
+    <polygon points="251.94,40 275.94,40 222.44,200 198.44,200"/>
+    <rect x="302.94" y="40" width="24" height="160"/>
+    <rect x="302.94" y="40" width="112" height="24"/>
+    <rect x="302.94" y="108" width="85.12" height="24"/>
+    <rect x="302.94" y="176" width="112" height="24"/>
+    <rect x="441.94" y="40" width="24" height="160"/>
+    <path d="M 453.94 52 H 516.58 C 538.18 52 538.18 69.8 529.78 83 C 538.18 96.2 538.18 114 516.58 114 H 453.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="483.78,117.6 503.94,117.6 564.66,200 540.66,200"/>
+    <path d="M 701 64 C 690.11 39.2 621.75 40.8 615.09 83.2 C 604.2 113.6 629.61 118.4 657.44 126.4 C 691.32 136 716.73 147.2 703.42 169.6 C 694.35 198.4 623.56 198.4 611.46 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="744.94" y="40" width="24" height="160"/>
+    <rect x="744.94" y="40" width="112" height="24"/>
+    <rect x="744.94" y="108" width="136.12" height="24"/>
+    <rect x="744.94" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-01">
+    <rect x="40" y="1546" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="56" y="1568" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-01 · F10</text>
+    <text x="364" y="1568" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(60 1588) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 701.86 64 C 689.71 39.2 622.97 40.8 615.68 83.2 C 604.26 113.6 622.98 118.4 649.24 126.4 C 685.44 136 708.72 147.2 694.95 169.6 C 685.13 198.4 615.66 198.4 602.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-02">
+    <rect x="394" y="1546" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="410" y="1568" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-02 · F10</text>
+    <text x="718" y="1568" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(414 1588) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 700.86 64 C 689 39.2 621.72 40.8 614.57 83.2 C 603.26 113.6 623.52 118.4 650.19 126.4 C 685.93 136 709.72 147.2 696.04 169.6 C 686.38 198.4 616.44 198.4 603.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-03">
+    <rect x="748" y="1546" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="764" y="1568" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-03 · F10</text>
+    <text x="1072" y="1568" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(768 1588) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 699.86 64 C 688.29 39.2 620.46 40.8 613.46 83.2 C 602.26 113.6 624.06 118.4 651.13 126.4 C 686.41 136 710.72 147.2 697.12 169.6 C 687.64 198.4 617.22 198.4 604.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-04">
+    <rect x="1102" y="1546" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1118" y="1568" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-04 · F10</text>
+    <text x="1426" y="1568" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(1122 1588) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 698.86 64 C 687.59 39.2 619.21 40.8 612.35 83.2 C 601.26 113.6 624.6 118.4 652.08 126.4 C 686.9 136 711.72 147.2 698.21 169.6 C 688.89 198.4 618 198.4 605.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-05">
+    <rect x="1456" y="1546" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="1472" y="1568" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-05 · F10</text>
+    <text x="1780" y="1568" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(1476 1588) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 697.86 64 C 686.88 39.2 617.95 40.8 611.24 83.2 C 600.26 113.6 625.14 118.4 653.02 126.4 C 687.38 136 712.72 147.2 699.3 169.6 C 690.15 198.4 618.78 198.4 606.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-06">
+    <rect x="1810" y="1546" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="1826" y="1568" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-06 · F10</text>
+    <text x="2134" y="1568" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(1830 1588) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 696.86 64 C 686.17 39.2 616.69 40.8 610.13 83.2 C 599.26 113.6 625.68 118.4 653.97 126.4 C 687.87 136 713.72 147.2 700.39 169.6 C 691.41 198.4 619.56 198.4 607.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-07">
+    <rect x="2164" y="1546" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2180" y="1568" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-07 · F10</text>
+    <text x="2488" y="1568" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(2184 1588) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 695.86 64 C 685.47 39.2 615.44 40.8 609.02 83.2 C 598.26 113.6 626.22 118.4 654.91 126.4 C 688.36 136 714.72 147.2 701.48 169.6 C 692.66 198.4 620.34 198.4 608.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-08">
+    <rect x="2518" y="1546" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="2534" y="1568" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-08 · F10</text>
+    <text x="2842" y="1568" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(2538 1588) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 694.86 64 C 684.76 39.2 614.18 40.8 607.91 83.2 C 597.26 113.6 626.76 118.4 655.86 126.4 C 688.84 136 715.72 147.2 702.56 169.6 C 693.92 198.4 621.12 198.4 609.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-09">
+    <rect x="2872" y="1546" width="340" height="140" rx="12" fill="#070A12" stroke="#1B2233"/>
+    <text x="2888" y="1568" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-09 · F10</text>
+    <text x="3196" y="1568" fill="#FFFFFF" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(2892 1588) scale(0.3)" color="#FFFFFF" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 693.86 64 C 684.05 39.2 612.93 40.8 606.8 83.2 C 596.26 113.6 627.3 118.4 656.8 126.4 C 689.33 136 716.72 147.2 703.65 169.6 C 695.17 198.4 621.9 198.4 610.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+  <g id="sheet-OVW-F10-10">
+    <rect x="3226" y="1546" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#D8DEE9"/>
+    <text x="3242" y="1568" fill="#070A12" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">OVW-F10-10 · F10</text>
+    <text x="3550" y="1568" fill="#070A12" opacity="0.64" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10">Turning S</text>
+    <g transform="translate(3246 1588) scale(0.3)" color="#070A12" fill="currentColor">
+      <polygon points="143.44,40 167.44,40 219.44,200 195.44,200"/>
+    <polygon points="247.44,40 271.44,40 219.44,200 195.44,200"/>
+    <rect x="298.44" y="40" width="24" height="160"/>
+    <rect x="298.44" y="40" width="112" height="24"/>
+    <rect x="298.44" y="108" width="85.12" height="24"/>
+    <rect x="298.44" y="176" width="112" height="24"/>
+    <rect x="437.44" y="40" width="24" height="160"/>
+    <path d="M 449.44 52 H 512.08 C 533.68 52 533.68 69.8 525.28 83 C 533.68 96.2 533.68 114 512.08 114 H 449.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="479.28,117.6 499.44,117.6 560.16,200 536.16,200"/>
+    <path d="M 692.86 64 C 683.34 39.2 611.67 40.8 605.69 83.2 C 595.26 113.6 627.84 118.4 657.75 126.4 C 689.81 136 717.72 147.2 704.74 169.6 C 696.43 198.4 622.68 198.4 611.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="741.44" y="40" width="24" height="160"/>
+    <rect x="741.44" y="40" width="112" height="24"/>
+    <rect x="741.44" y="108" width="115.12" height="24"/>
+    <rect x="741.44" y="176" width="112" height="24"/>
+    </g>
+  </g>
+</svg>

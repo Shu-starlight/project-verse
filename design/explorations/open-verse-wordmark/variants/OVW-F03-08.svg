@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img"
+  aria-labelledby="OVW-F03-08-title OVW-F03-08-desc"
+  style="color:var(--verse-mark-color, #070A12)">
+  <title id="OVW-F03-08-title">OVW-F03-08 — VERSE Open Verse Wordmark / Expanding Cadence</title>
+  <desc id="OVW-F03-08-desc">広がる韻律ファミリー。最終Eの中線を接続式で継続させた、カスタム大文字VERSEワードマーク案。ID OVW-F03-08。</desc>
+  <metadata>{&quot;artwork&quot;: &quot;custom SVG paths and primitives; no font dependency&quot;, &quot;colorways&quot;: [&quot;#070A12&quot;, &quot;#FFFFFF&quot;], &quot;defaultColor&quot;: &quot;#070A12&quot;, &quot;family&quot;: &quot;F03&quot;, &quot;familyName&quot;: &quot;Expanding Cadence&quot;, &quot;id&quot;: &quot;OVW-F03-08&quot;, &quot;intent&quot;: &quot;語末へ向けて文字間の呼吸を広げ、一節が次へ展開する時間感覚をつくる。&quot;, &quot;inverseColor&quot;: &quot;#FFFFFF&quot;, &quot;parameters&quot;: {&quot;continuation_arm&quot;: &quot;middle&quot;, &quot;continuation_gap&quot;: 9, &quot;continuation_mode&quot;: &quot;connected&quot;, &quot;continuation_terminal&quot;: null, &quot;cut&quot;: 0, &quot;e_middle_ratio&quot;: 0.76, &quot;e_width&quot;: 112, &quot;extension&quot;: 46, &quot;final_e_bottom_ratio&quot;: 1.0, &quot;final_e_top_ratio&quot;: 1.0, &quot;gap_pattern&quot;: [21, 26.799999999999997, 32.6, 39.400000000000006], &quot;pair_links&quot;: false, &quot;r_bowl_height&quot;: 86, &quot;r_leg_drive&quot;: 2.6000000000000005, &quot;r_open_gap&quot;: 0, &quot;r_style&quot;: &quot;curve&quot;, &quot;r_width&quot;: 128, &quot;s_shear&quot;: 0, &quot;s_tension&quot;: 1.0, &quot;s_waist&quot;: 0, &quot;s_width&quot;: 122, &quot;stem&quot;: 25, &quot;terminal&quot;: &quot;square&quot;, &quot;tracking&quot;: 27, &quot;v_apex_shift&quot;: 0, &quot;v_width&quot;: 128}, &quot;shapeHash&quot;: &quot;85e1c4285b43500a4738a1e57f7af069915deac0b615ce60da643bec0743c259&quot;, &quot;status&quot;: &quot;Exploratory&quot;, &quot;word&quot;: &quot;VERSE&quot;}</metadata>
+  <g id="OVW-F03-08-wordmark" aria-label="VERSE" fill="currentColor">
+    <polygon points="129.54,40 154.54,40 206.04,200 181.04,200"/>
+    <polygon points="232.54,40 257.54,40 206.04,200 181.04,200"/>
+    <rect x="278.54" y="40" width="25" height="160"/>
+    <rect x="278.54" y="40" width="112" height="25"/>
+    <rect x="278.54" y="107.5" width="85.12" height="25"/>
+    <rect x="278.54" y="175" width="112" height="25"/>
+    <rect x="417.34" y="40" width="25" height="160"/>
+    <path d="M 429.84 52.5 H 490.93 C 513.43 52.5 513.43 69.25 504.68 83 C 513.43 96.75 513.43 113.5 490.93 113.5 H 429.84" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="458.76,117.25 479.76,117.25 542.44,200 517.44,200"/>
+    <path d="M 682.86 64 C 671.88 39.2 602.95 40.8 596.24 83.2 C 585.26 113.6 610.88 118.4 638.94 126.4 C 673.1 136 698.72 147.2 685.3 169.6 C 676.15 198.4 604.78 198.4 592.58 172.8" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="739.34" y="40" width="25" height="160"/>
+    <rect x="739.34" y="40" width="112" height="25"/>
+    <rect x="739.34" y="107.5" width="131.12" height="25"/>
+    <rect x="739.34" y="175" width="112" height="25"/>
+  </g>
+</svg>

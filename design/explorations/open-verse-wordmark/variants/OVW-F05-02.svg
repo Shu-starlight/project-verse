@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img"
+  aria-labelledby="OVW-F05-02-title OVW-F05-02-desc"
+  style="color:var(--verse-mark-color, #070A12)">
+  <title id="OVW-F05-02-title">OVW-F05-02 — VERSE Open Verse Wordmark / Human Joints</title>
+  <desc id="OVW-F05-02-desc">人間的な接合部ファミリー。最終Eの中線を接続式で継続させた、カスタム大文字VERSEワードマーク案。ID OVW-F05-02。</desc>
+  <metadata>{&quot;artwork&quot;: &quot;custom SVG paths and primitives; no font dependency&quot;, &quot;colorways&quot;: [&quot;#070A12&quot;, &quot;#FFFFFF&quot;], &quot;defaultColor&quot;: &quot;#070A12&quot;, &quot;family&quot;: &quot;F05&quot;, &quot;familyName&quot;: &quot;Human Joints&quot;, &quot;id&quot;: &quot;OVW-F05-02&quot;, &quot;intent&quot;: &quot;丸い接点と抑えた線幅で、幾何学的な精度の中に人間的な温度を残す。&quot;, &quot;inverseColor&quot;: &quot;#FFFFFF&quot;, &quot;parameters&quot;: {&quot;continuation_arm&quot;: &quot;middle&quot;, &quot;continuation_gap&quot;: 9, &quot;continuation_mode&quot;: &quot;connected&quot;, &quot;continuation_terminal&quot;: null, &quot;cut&quot;: 0, &quot;e_middle_ratio&quot;: 0.76, &quot;e_width&quot;: 112, &quot;extension&quot;: 29, &quot;final_e_bottom_ratio&quot;: 1.0, &quot;final_e_top_ratio&quot;: 1.0, &quot;gap_pattern&quot;: null, &quot;pair_links&quot;: false, &quot;r_bowl_height&quot;: 86, &quot;r_leg_drive&quot;: -1, &quot;r_open_gap&quot;: 0, &quot;r_style&quot;: &quot;curve&quot;, &quot;r_width&quot;: 128, &quot;s_shear&quot;: 0, &quot;s_tension&quot;: 1.0, &quot;s_waist&quot;: 0, &quot;s_width&quot;: 122, &quot;stem&quot;: 24, &quot;terminal&quot;: &quot;round&quot;, &quot;tracking&quot;: 27, &quot;v_apex_shift&quot;: -4, &quot;v_width&quot;: 124}, &quot;shapeHash&quot;: &quot;1f1dd66623ca0f32a4799bb480bef0ff2552cd3317ea09e48c3a2c35ad219d02&quot;, &quot;status&quot;: &quot;Exploratory&quot;, &quot;word&quot;: &quot;VERSE&quot;}</metadata>
+  <g id="OVW-F05-02-wordmark" aria-label="VERSE" fill="currentColor">
+    <path d="M 157.94 52 L 203.94 194 L 257.94 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="296.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="296.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="296.94" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="296.94" y="176" width="112" height="24" rx="12"/>
+    <rect x="435.94" y="40" width="24" height="160" rx="12"/>
+    <path d="M 447.94 52 H 510.58 C 532.18 52 532.18 69.8 523.78 83 C 532.18 96.2 532.18 114 510.58 114 H 447.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 487.86 117.6 L 549.66 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 695.86 64 C 684.88 39.2 615.95 40.8 609.24 83.2 C 598.26 113.6 623.88 118.4 651.94 126.4 C 686.1 136 711.72 147.2 698.3 169.6 C 689.15 198.4 617.78 198.4 605.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="739.94" y="40" width="24" height="160" rx="12"/>
+    <rect x="739.94" y="40" width="112" height="24" rx="12"/>
+    <rect x="739.94" y="108" width="114.12" height="24" rx="12"/>
+    <rect x="739.94" y="176" width="112" height="24" rx="12"/>
+  </g>
+</svg>
