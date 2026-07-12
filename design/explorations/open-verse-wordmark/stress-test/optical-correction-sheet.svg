@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2440 1430" width="2440" height="1430"
+  role="img" aria-labelledby="document-title document-desc">
+  <title id="document-title">VERSE top-three optical correction sheet</title>
+  <desc id="document-desc">Exploratory, not approved comparison of the unchanged originals and optical proofs for OVW-F01-06, OVW-F05-03, and OVW-F03-04.</desc>
+  <rect width="2440" height="1430" fill="#F2F4F8"/>
+  <text x="48" y="58" fill="#070A12" font-family="Arial, sans-serif" font-size="34" font-weight="700">OPTICAL CORRECTION · TOP THREE</text>
+  <text x="48" y="88" fill="#5D6678" font-family="Arial, sans-serif" font-size="16">Original geometry versus controlled optical proof · source SVGs remain unchanged</text>
+  <rect x="48" y="104" width="2344" height="38" rx="19" fill="#E6E2FF"/>
+  <text x="68" y="129" fill="#352B86" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">EXPLORATORY OPTICAL PROOFS · NOT APPROVED VERSE LOGOS</text>
+  <g id="optical-row-OVW-F01-06">
+    <text x="56" y="220" fill="#070A12" font-family="Arial, sans-serif" font-size="25" font-weight="700">OVW-F01-06</text>
+    <text x="56" y="248" fill="#5D6678" font-family="Arial, sans-serif" font-size="14">Final-E Next Arm</text>
+    <rect x="300" y="190" width="930" height="270" rx="18" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="326" y="222" fill="#5D6678" font-family="Arial, sans-serif" font-size="14" font-weight="700">SOURCE · UNCHANGED</text>
+    <g transform="translate(335 235) scale(0.86)" color="#070A12" fill="currentColor" opacity="1">
+      <polygon points="138.94,40 162.94,40 214.94,200 190.94,200"/>
+    <polygon points="242.94,40 266.94,40 214.94,200 190.94,200"/>
+    <rect x="293.94" y="40" width="24" height="160"/>
+    <rect x="293.94" y="40" width="112" height="24"/>
+    <rect x="293.94" y="108" width="85.12" height="24"/>
+    <rect x="293.94" y="176" width="112" height="24"/>
+    <rect x="432.94" y="40" width="24" height="160"/>
+    <path d="M 444.94 52 H 507.58 C 529.18 52 529.18 69.8 520.78 83 C 529.18 96.2 529.18 114 507.58 114 H 444.94" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="474.78,117.6 494.94,117.6 555.66,200 531.66,200"/>
+    <path d="M 692.86 64 C 681.88 39.2 612.95 40.8 606.24 83.2 C 595.26 113.6 620.88 118.4 648.94 126.4 C 683.1 136 708.72 147.2 695.3 169.6 C 686.15 198.4 614.78 198.4 602.58 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="736.94" y="40" width="24" height="160"/>
+    <rect x="736.94" y="40" width="112" height="24"/>
+    <rect x="736.94" y="108" width="124.12" height="24"/>
+    <rect x="736.94" y="176" width="112" height="24"/>
+    </g>
+    <rect x="1260" y="190" width="1120" height="270" rx="18" fill="#070A12"/>
+    <text x="1286" y="222" fill="#FFFFFF" opacity="0.68" font-family="Arial, sans-serif" font-size="14" font-weight="700">OPTICAL PROOF · SAME CANDIDATE ID</text>
+    <g transform="translate(1390 235) scale(0.86)" color="#FFFFFF" fill="currentColor" opacity="1">
+      <polygon points="139.44,40 163.94,40 215.69,200 191.19,200"/>
+    <polygon points="240.94,40 265.44,40 215.69,200 191.19,200"/>
+    <rect x="290.44" y="40" width="24.5" height="160"/>
+    <rect x="290.44" y="40" width="112" height="24.5"/>
+    <rect x="290.44" y="107.75" width="85.12" height="24.5"/>
+    <rect x="290.44" y="175.5" width="112" height="24.5"/>
+    <rect x="429.44" y="40" width="24.5" height="160"/>
+    <path d="M 441.69 52.25 H 503.55 C 525.61 52.25 525.61 68.53 517.03 82 C 525.61 95.47 525.61 111.75 503.55 111.75 H 441.69" fill="none" stroke="currentColor" stroke-width="24.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="471.07,115.42 491.65,115.42 553.05,200 528.55,200"/>
+    <path d="M 689.36 64 C 678.38 39.2 609.45 40.8 602.74 83.2 C 591.76 113.6 617.38 118.4 645.44 126.4 C 679.6 136 705.22 147.2 691.8 169.6 C 682.65 198.4 611.28 198.4 599.08 172.8" fill="none" stroke="currentColor" stroke-width="24.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="733.44" y="40" width="24.5" height="160"/>
+    <rect x="733.44" y="40" width="112" height="24.5"/>
+    <rect x="733.44" y="107.75" width="127.12" height="24.5"/>
+    <rect x="733.44" y="175.5" width="112" height="24.5"/>
+    </g>
+    <line x1="300" y1="490" x2="2380" y2="490" stroke="#CDD3DD"/>
+    <text x="300" y="524" fill="#070A12" font-family="Arial, sans-serif" font-size="16" font-weight="700">Reviewed adjustment</text>
+    <text x="484" y="524" fill="#5D6678" font-family="Arial, sans-serif" font-size="16">stem 24.5 · gaps 25/27/27/27 · V 126/apex 1 · R bowl 84/drive 1 · final E +42</text>
+    <text x="300" y="550" fill="#5D6678" font-family="Arial, sans-serif" font-size="13">S-specific parameters and the family-defining concept are unchanged. This is review evidence, not a new proposal.</text>
+  </g>
+  <g id="optical-row-OVW-F05-03">
+    <text x="56" y="610" fill="#070A12" font-family="Arial, sans-serif" font-size="25" font-weight="700">OVW-F05-03</text>
+    <text x="56" y="638" fill="#5D6678" font-family="Arial, sans-serif" font-size="14">Human Joints</text>
+    <rect x="300" y="580" width="930" height="270" rx="18" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="326" y="612" fill="#5D6678" font-family="Arial, sans-serif" font-size="14" font-weight="700">SOURCE · UNCHANGED</text>
+    <g transform="translate(335 625) scale(0.86)" color="#070A12" fill="currentColor" opacity="1">
+      <path d="M 154.44 52 L 202.44 194 L 256.44 52" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="295.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="295.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="295.44" y="108" width="85.12" height="24" rx="12"/>
+    <rect x="295.44" y="176" width="112" height="24" rx="12"/>
+    <rect x="434.44" y="40" width="24" height="160" rx="12"/>
+    <path d="M 446.44 52 H 509.08 C 530.68 52 530.68 69.8 522.28 83 C 530.68 96.2 530.68 114 509.08 114 H 446.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 486.36 117.6 L 549.16 192" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 694.36 64 C 683.38 39.2 614.45 40.8 607.74 83.2 C 596.76 113.6 622.38 118.4 650.44 126.4 C 684.6 136 710.22 147.2 696.8 169.6 C 687.65 198.4 616.28 198.4 604.08 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="738.44" y="40" width="24" height="160" rx="12"/>
+    <rect x="738.44" y="40" width="112" height="24" rx="12"/>
+    <rect x="738.44" y="108" width="119.12" height="24" rx="12"/>
+    <rect x="738.44" y="176" width="112" height="24" rx="12"/>
+    </g>
+    <rect x="1260" y="580" width="1120" height="270" rx="18" fill="#070A12"/>
+    <text x="1286" y="612" fill="#FFFFFF" opacity="0.68" font-family="Arial, sans-serif" font-size="14" font-weight="700">OPTICAL PROOF · SAME CANDIDATE ID</text>
+    <g transform="translate(1390 625) scale(0.86)" color="#FFFFFF" fill="currentColor" opacity="1">
+      <path d="M 150.69 51.75 L 201.44 194.12 L 254.19 51.75" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="291.94" y="40" width="23.5" height="160" rx="11.75"/>
+    <rect x="291.94" y="40" width="112" height="23.5" rx="11.75"/>
+    <rect x="291.94" y="108.25" width="85.12" height="23.5" rx="11.75"/>
+    <rect x="291.94" y="176.5" width="112" height="23.5" rx="11.75"/>
+    <rect x="430.94" y="40" width="23.5" height="160" rx="11.75"/>
+    <path d="M 442.69 51.75 H 506.1 C 527.25 51.75 527.25 69.08 519.03 82 C 527.25 94.92 527.25 112.25 506.1 112.25 H 442.69" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 482.86 115.78 L 546.94 192.17" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 691.86 64 C 680.88 39.2 611.95 40.8 605.24 83.2 C 594.26 113.6 619.88 118.4 647.94 126.4 C 682.1 136 707.72 147.2 694.3 169.6 C 685.15 198.4 613.78 198.4 601.58 172.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="735.94" y="40" width="23.5" height="160" rx="11.75"/>
+    <rect x="735.94" y="40" width="112" height="23.5" rx="11.75"/>
+    <rect x="735.94" y="108.25" width="125.12" height="23.5" rx="11.75"/>
+    <rect x="735.94" y="176.5" width="112" height="23.5" rx="11.75"/>
+    </g>
+    <line x1="300" y1="880" x2="2380" y2="880" stroke="#CDD3DD"/>
+    <text x="300" y="914" fill="#070A12" font-family="Arial, sans-serif" font-size="16" font-weight="700">Reviewed adjustment</text>
+    <text x="484" y="914" fill="#5D6678" font-family="Arial, sans-serif" font-size="16">stem 23.5 · gaps 26/27/28/27 · V 127/apex -1 · R bowl 84/drive 1 · final E +40</text>
+    <text x="300" y="940" fill="#5D6678" font-family="Arial, sans-serif" font-size="13">S-specific parameters and the family-defining concept are unchanged. This is review evidence, not a new proposal.</text>
+  </g>
+  <g id="optical-row-OVW-F03-04">
+    <text x="56" y="1000" fill="#070A12" font-family="Arial, sans-serif" font-size="25" font-weight="700">OVW-F03-04</text>
+    <text x="56" y="1028" fill="#5D6678" font-family="Arial, sans-serif" font-size="14">Expanding Cadence</text>
+    <rect x="300" y="970" width="930" height="270" rx="18" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="326" y="1002" fill="#5D6678" font-family="Arial, sans-serif" font-size="14" font-weight="700">SOURCE · UNCHANGED</text>
+    <g transform="translate(335 1015) scale(0.86)" color="#070A12" fill="currentColor" opacity="1">
+      <polygon points="150.34,40 175.34,40 226.84,200 201.84,200"/>
+    <polygon points="253.34,40 278.34,40 226.84,200 201.84,200"/>
+    <rect x="295.34" y="40" width="25" height="160"/>
+    <rect x="295.34" y="40" width="112" height="25"/>
+    <rect x="295.34" y="107.5" width="85.12" height="25"/>
+    <rect x="295.34" y="175" width="112" height="25"/>
+    <rect x="428.54" y="40" width="25" height="160"/>
+    <path d="M 441.04 52.5 H 502.13 C 524.63 52.5 524.63 69.25 515.88 83 C 524.63 96.75 524.63 113.5 502.13 113.5 H 441.04" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="469.96,117.25 490.96,117.25 550.44,200 525.44,200"/>
+    <path d="M 686.86 64 C 675.88 39.2 606.95 40.8 600.24 83.2 C 589.26 113.6 614.88 118.4 642.94 126.4 C 677.1 136 702.72 147.2 689.3 169.6 C 680.15 198.4 608.78 198.4 596.58 172.8" fill="none" stroke="currentColor" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="734.54" y="40" width="25" height="160"/>
+    <rect x="734.54" y="40" width="112" height="25"/>
+    <rect x="734.54" y="107.5" width="115.12" height="25"/>
+    <rect x="734.54" y="175" width="112" height="25"/>
+    </g>
+    <rect x="1260" y="970" width="1120" height="270" rx="18" fill="#070A12"/>
+    <text x="1286" y="1002" fill="#FFFFFF" opacity="0.68" font-family="Arial, sans-serif" font-size="14" font-weight="700">OPTICAL PROOF · SAME CANDIDATE ID</text>
+    <g transform="translate(1390 1015) scale(0.86)" color="#FFFFFF" fill="currentColor" opacity="1">
+      <polygon points="147.94,40 172.44,40 224.19,200 199.69,200"/>
+    <polygon points="249.44,40 273.94,40 224.19,200 199.69,200"/>
+    <rect x="291.94" y="40" width="24.5" height="160"/>
+    <rect x="291.94" y="40" width="112" height="24.5"/>
+    <rect x="291.94" y="107.75" width="85.12" height="24.5"/>
+    <rect x="291.94" y="175.5" width="112" height="24.5"/>
+    <rect x="425.94" y="40" width="24.5" height="160"/>
+    <path d="M 438.19 52.25 H 500.05 C 522.11 52.25 522.11 69.03 513.53 82.5 C 522.11 95.97 522.11 112.75 500.05 112.75 H 438.19" fill="none" stroke="currentColor" stroke-width="24.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="467.57,116.42 488.15,116.42 548.55,200 524.05,200"/>
+    <path d="M 684.86 64 C 673.88 39.2 604.95 40.8 598.24 83.2 C 587.26 113.6 612.88 118.4 640.94 126.4 C 675.1 136 700.72 147.2 687.3 169.6 C 678.15 198.4 606.78 198.4 594.58 172.8" fill="none" stroke="currentColor" stroke-width="24.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="731.94" y="40" width="24.5" height="160"/>
+    <rect x="731.94" y="40" width="112" height="24.5"/>
+    <rect x="731.94" y="107.75" width="120.12" height="24.5"/>
+    <rect x="731.94" y="175.5" width="112" height="24.5"/>
+    </g>
+    <line x1="300" y1="1270" x2="2380" y2="1270" stroke="#CDD3DD"/>
+    <text x="300" y="1304" fill="#070A12" font-family="Arial, sans-serif" font-size="16" font-weight="700">Reviewed adjustment</text>
+    <text x="484" y="1304" fill="#5D6678" font-family="Arial, sans-serif" font-size="16">stem 24.5 · gaps 18/22/26/30 · V 126/apex 1 · R bowl 85/drive 0 · final E +35</text>
+    <text x="300" y="1330" fill="#5D6678" font-family="Arial, sans-serif" font-size="13">S-specific parameters and the family-defining concept are unchanged. This is review evidence, not a new proposal.</text>
+  </g>
+</svg>

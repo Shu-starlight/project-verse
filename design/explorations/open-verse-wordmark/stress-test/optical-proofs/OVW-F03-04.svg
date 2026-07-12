@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img"
+  aria-labelledby="OVW-F03-04-optical-title OVW-F03-04-optical-desc"
+  data-candidate-id="OVW-F03-04" data-shape-hash="71934af2c4be39ef1fe4b08c0c5e91fd9eb878d3cd519a8486f1de534964eb73"
+  style="color:var(--verse-mark-color, #070A12)">
+  <title id="OVW-F03-04-optical-title">OVW-F03-04 — VERSE optical proof</title>
+  <desc id="OVW-F03-04-optical-desc">Exploratory optical correction of the existing OVW-F03-04 VERSE wordmark. Not approved; no new logo or standalone symbol.</desc>
+  <metadata>{&quot;allowedAdjustmentsOnly&quot;: [&quot;extension&quot;, &quot;gap_pattern&quot;, &quot;r_bowl_height&quot;, &quot;r_leg_drive&quot;, &quot;stem&quot;, &quot;v_apex_shift&quot;, &quot;v_width&quot;], &quot;artwork&quot;: &quot;custom SVG paths and primitives; no font dependency&quot;, &quot;candidateId&quot;: &quot;OVW-F03-04&quot;, &quot;corrections&quot;: {&quot;extension&quot;: 35, &quot;gap_pattern&quot;: [18, 22, 26, 30], &quot;r_bowl_height&quot;: 85, &quot;r_leg_drive&quot;: 0, &quot;stem&quot;: 24.5, &quot;v_apex_shift&quot;: 1, &quot;v_width&quot;: 126}, &quot;kind&quot;: &quot;optical proof&quot;, &quot;shapeHash&quot;: &quot;71934af2c4be39ef1fe4b08c0c5e91fd9eb878d3cd519a8486f1de534964eb73&quot;, &quot;source&quot;: &quot;../../variants/OVW-F03-04.svg&quot;, &quot;standaloneSymbolAdded&quot;: false, &quot;status&quot;: &quot;Exploratory — not approved&quot;}</metadata>
+  <g id="OVW-F03-04-optical-wordmark" aria-label="VERSE" fill="currentColor">
+    <polygon points="147.94,40 172.44,40 224.19,200 199.69,200"/>
+    <polygon points="249.44,40 273.94,40 224.19,200 199.69,200"/>
+    <rect x="291.94" y="40" width="24.5" height="160"/>
+    <rect x="291.94" y="40" width="112" height="24.5"/>
+    <rect x="291.94" y="107.75" width="85.12" height="24.5"/>
+    <rect x="291.94" y="175.5" width="112" height="24.5"/>
+    <rect x="425.94" y="40" width="24.5" height="160"/>
+    <path d="M 438.19 52.25 H 500.05 C 522.11 52.25 522.11 69.03 513.53 82.5 C 522.11 95.97 522.11 112.75 500.05 112.75 H 438.19" fill="none" stroke="currentColor" stroke-width="24.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="467.57,116.42 488.15,116.42 548.55,200 524.05,200"/>
+    <path d="M 684.86 64 C 673.88 39.2 604.95 40.8 598.24 83.2 C 587.26 113.6 612.88 118.4 640.94 126.4 C 675.1 136 700.72 147.2 687.3 169.6 C 678.15 198.4 606.78 198.4 594.58 172.8" fill="none" stroke="currentColor" stroke-width="24.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="731.94" y="40" width="24.5" height="160"/>
+    <rect x="731.94" y="40" width="112" height="24.5"/>
+    <rect x="731.94" y="107.75" width="120.12" height="24.5"/>
+    <rect x="731.94" y="175.5" width="112" height="24.5"/>
+  </g>
+</svg>

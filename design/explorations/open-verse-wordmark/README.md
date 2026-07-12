@@ -11,6 +11,7 @@
 - [一次選抜12案](./shortlist-sheet.svg)
 - [100案カタログ](./catalog.md)
 - [一次レビュー](./REVIEW.md)
+- [トップ3 Brand Stress Test](./stress-test/README.md) — `Exploratory / No selection`
 - [生成マニフェスト](./manifest.json)
 
 ## Exploration families
