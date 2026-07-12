@@ -92,10 +92,18 @@ VERSEをマスターブランドとし、将来の活動領域を共通の命名
 - **Wordmark first:** `VERSE` の文字そのものを中心に、信頼と持続性を表す。
 - **Open continuation:** 一節が次へ続く余白、接続、前進を造形の手がかりにする。
 - **Human and technical:** 幾何学的な精度と、人が感じる温度を両立する。
-- **Distinct without decoration:** 一時的なAI表現（脳、回路、魔法の光）に依存しない。
+- **Distinct without decoration:** 一時的なAI表現（脳、回路、sparkle、無限記号、六角形、発光グラデーション、上向き矢印、結び目構造）を避ける。
 - **Works everywhere:** 小さなアイコン、単色、印刷、暗背景でも識別できることを検証する。
 
 正式ロゴが承認されるまでは、装飾した仮ロゴを公式ロゴとして固定しない。テキスト表記 `VERSE` を優先する。
+
+### Current Exploration
+
+- [Open Verse Wordmark — 100 Explorations](../design/explorations/open-verse-wordmark/README.md)
+- Status: `Exploratory`
+- 100案は比較可能な造形仮説であり、正式ロゴや商標クリアランスを意味しない。
+- 次工程の深化対象は `OVW-F01-06`、`OVW-F05-03`、`OVW-F03-04` の3案とする。いずれも最終候補や正式採用ではない。
+- 正式採用前に、光学補正、16px、印刷、刺繍、サブブランドロックアップ、類似図形・商標調査を完了する。
 
 ## 8. Color System
 
@@ -111,6 +119,7 @@ VERSEをマスターブランドとし、将来の活動領域を共通の命名
 ### Color Rules
 
 - Midnight BlackとWhiteを基調にし、アクセント色は意味のある箇所に絞る。
+- ロゴの正本候補はMidnight BlackまたはWhiteの単色とし、Electric IndigoとCyanは周辺表現に限定する。
 - Electric IndigoとCyanだけで状態や情報を区別しない。テキスト、アイコン、形を併用する。
 - 本文、ボタン、リンク、フォーカス表示は、実装時に対象サイズと状態ごとのコントラストを検証する。
 - グラデーションは `Electric Indigo → Cyan` を候補とするが、未来感を演出するだけの使用は避ける。

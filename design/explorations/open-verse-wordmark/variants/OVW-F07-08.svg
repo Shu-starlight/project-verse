@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img"
+  aria-labelledby="OVW-F07-08-title OVW-F07-08-desc"
+  style="color:var(--verse-mark-color, #070A12)">
+  <title id="OVW-F07-08-title">OVW-F07-08 — VERSE Open Verse Wordmark / Linked Pairs</title>
+  <desc id="OVW-F07-08-desc">対になる接続ファミリー。最終Eの中線を接続式で継続させた、カスタム大文字VERSEワードマーク案。ID OVW-F07-08。</desc>
+  <metadata>{&quot;artwork&quot;: &quot;custom SVG paths and primitives; no font dependency&quot;, &quot;colorways&quot;: [&quot;#070A12&quot;, &quot;#FFFFFF&quot;], &quot;defaultColor&quot;: &quot;#070A12&quot;, &quot;family&quot;: &quot;F07&quot;, &quot;familyName&quot;: &quot;Linked Pairs&quot;, &quot;id&quot;: &quot;OVW-F07-08&quot;, &quot;intent&quot;: &quot;VEとRSを近づける韻律で文字同士の協働をつくり、単語全体の結束を比較する。&quot;, &quot;inverseColor&quot;: &quot;#FFFFFF&quot;, &quot;parameters&quot;: {&quot;continuation_arm&quot;: &quot;middle&quot;, &quot;continuation_gap&quot;: 9, &quot;continuation_mode&quot;: &quot;connected&quot;, &quot;continuation_terminal&quot;: null, &quot;cut&quot;: 0, &quot;e_middle_ratio&quot;: 0.76, &quot;e_width&quot;: 112, &quot;extension&quot;: 28, &quot;final_e_bottom_ratio&quot;: 1.0, &quot;final_e_top_ratio&quot;: 1.0, &quot;gap_pattern&quot;: [17, 32, 15.600000000000001, 33.4], &quot;pair_links&quot;: true, &quot;r_bowl_height&quot;: 86, &quot;r_leg_drive&quot;: 0, &quot;r_open_gap&quot;: 0, &quot;r_style&quot;: &quot;curve&quot;, &quot;r_width&quot;: 128, &quot;s_shear&quot;: 0, &quot;s_tension&quot;: 1.0, &quot;s_waist&quot;: 0, &quot;s_width&quot;: 122, &quot;stem&quot;: 24, &quot;terminal&quot;: &quot;square&quot;, &quot;tracking&quot;: 27, &quot;v_apex_shift&quot;: 0, &quot;v_width&quot;: 128}, &quot;shapeHash&quot;: &quot;b0c6416d709b93dc6db11991e063b3dca0023e26e4d607e1792224eb6cb7b095&quot;, &quot;status&quot;: &quot;Exploratory&quot;, &quot;word&quot;: &quot;VERSE&quot;}</metadata>
+  <g id="OVW-F07-08-wordmark" aria-label="VERSE" fill="currentColor">
+    <polygon points="149.44,40 173.44,40 225.44,200 201.44,200"/>
+    <polygon points="253.44,40 277.44,40 225.44,200 201.44,200"/>
+    <rect x="294.44" y="40" width="24" height="160"/>
+    <rect x="294.44" y="40" width="112" height="24"/>
+    <rect x="294.44" y="108" width="85.12" height="24"/>
+    <rect x="294.44" y="176" width="112" height="24"/>
+    <rect x="438.44" y="40" width="24" height="160"/>
+    <path d="M 450.44 52 H 513.08 C 534.68 52 534.68 69.8 526.28 83 C 534.68 96.2 534.68 114 513.08 114 H 450.44" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <polygon points="480.28,117.6 500.44,117.6 561.16,200 537.16,200"/>
+    <path d="M 686.96 64 C 675.98 39.2 607.05 40.8 600.34 83.2 C 589.36 113.6 614.98 118.4 643.04 126.4 C 677.2 136 702.82 147.2 689.4 169.6 C 680.25 198.4 608.88 198.4 596.68 172.8" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="737.44" y="40" width="24" height="160"/>
+    <rect x="737.44" y="40" width="112" height="24"/>
+    <rect x="737.44" y="108" width="113.12" height="24"/>
+    <rect x="737.44" y="176" width="112" height="24"/>
+    <rect x="276.44" y="48.64" width="19" height="6.72" rx="3.36"/>
+    <path d="M 547.24 189.92 L 596.68 172.8" fill="none" stroke="currentColor" stroke-width="6.72" stroke-linecap="round"/>
+  </g>
+</svg>
