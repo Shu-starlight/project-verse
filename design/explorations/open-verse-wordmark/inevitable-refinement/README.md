@@ -12,6 +12,10 @@ The retained grammar is one sentence:
 
 > A quiet custom `VERSE` wordmark whose final E middle arm alone continues in the reading direction.
 
+## Follow-up
+
+The 2026-07-13 [Institutional Growth](../institutional-growth/README.md) continues this exact `OVW-F01-06` lead. It treats this proof as the preserved before-state, then shifts weight, proportion, spacing, terminals, and application context from luxury-fashion codes toward a trusted institutional signature. It does not introduce another candidate, symbol, monogram, or direct `RE:VERSE` construction.
+
 ## Review package
 
 - [Positive optical master](./master/OVW-F01-06-positive.svg)

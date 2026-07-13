@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 677 166" role="img"
+  aria-labelledby="OVW-F01-06-positive-growth-title OVW-F01-06-positive-growth-desc"
+  data-candidate-id="OVW-F01-06" data-polarity="positive"
+  data-shape-hash="eeb2046c3eb0009b9e346aec7e5952c6e6a3d8de82b8aaf43162240a9bf0a19e" style="color:var(--verse-mark-color, #070A12)">
+  <title id="OVW-F01-06-positive-growth-title">Exploratory OVW-F01-06 institutional-growth positive wordmark</title>
+  <desc id="OVW-F01-06-positive-growth-desc">Not approved. The existing OVW-F01-06 wordmark cultivated as a trusted institutional signature; no new candidate, symbol, monogram, or direct future-brand construction.</desc>
+  <metadata>{&quot;artwork&quot;: &quot;custom SVG geometry; no font dependency&quot;, &quot;candidateId&quot;: &quot;OVW-F01-06&quot;, &quot;clearSpaceMinimum&quot;: 80.0, &quot;directFutureBrandEncodingAdded&quot;: false, &quot;finalEArm&quot;: 120.0, &quot;finalEExtension&quot;: 10.0, &quot;glyphWidths&quot;: [120.0, 110.0, 124.0, 118.0, 110.0], &quot;kind&quot;: &quot;institutional growth positive optical master&quot;, &quot;metrics&quot;: {&quot;e_horizontal&quot;: 24.0, &quot;e_vertical&quot;: 26.0, &quot;edge_inset&quot;: 0.0, &quot;polarity&quot;: &quot;positive&quot;, &quot;r_bowl&quot;: 25.5, &quot;r_leg&quot;: 26.0, &quot;s_curve&quot;: 25.5, &quot;v_diagonal&quot;: 27.0}, &quot;newCandidateAdded&quot;: false, &quot;pairGaps&quot;: [20.0, 23.0, 19.0, 21.0], &quot;polarity&quot;: &quot;positive&quot;, &quot;shapeHash&quot;: &quot;eeb2046c3eb0009b9e346aec7e5952c6e6a3d8de82b8aaf43162240a9bf0a19e&quot;, &quot;source&quot;: &quot;../../inevitable-refinement/master/OVW-F01-06-positive.svg&quot;, &quot;standaloneSymbolAdded&quot;: false, &quot;status&quot;: &quot;Exploratory growth proof — not approved&quot;, &quot;visibleInkWidth&quot;: 675.0}</metadata>
+  <g id="OVW-F01-06-institutional-growth-positive" aria-label="VERSE" color="currentColor">
+    <path d="M 1 3 L 28 3 L 62 128 L 94 3 L 121 3 L 64 164 L 60 164 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="141" y="3" width="26" height="160" fill="currentColor"/>
+    <rect x="141" y="3" width="108" height="24" fill="currentColor"/>
+    <rect x="141" y="70" width="82" height="24" fill="currentColor"/>
+    <rect x="141" y="139" width="110" height="24" fill="currentColor"/>
+    <rect x="274" y="3" width="26" height="160" fill="currentColor"/>
+    <path d="M 287 15.75 H 347 C 360 15.75 368 27.5 368 46.875 C 368 66.25 360 78 347 78 H 287" fill="none" stroke="currentColor" stroke-width="25.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 328 82 C 336 82 344 85 350 93 L 396 163 L 370 163 L 332 101 C 329 96 327 89 328 82 Z" fill="currentColor"/>
+    <path d="M 518.5 28 C 509.5 8 446 8 436 47.5 C 428.5 77.125 449.5 81.5 476 89 C 509.125 98.375 529.5 107.5 520.5 131 C 510.6 156.85 445 159.5 434 135" fill="none" stroke="currentColor" stroke-width="25.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="556" y="3" width="26" height="160" fill="currentColor"/>
+    <rect x="556" y="3" width="108" height="24" fill="currentColor"/>
+    <rect x="556" y="70" width="120" height="24" fill="currentColor"/>
+    <rect x="556" y="139" width="110" height="24" fill="currentColor"/>
+  </g>
+</svg>

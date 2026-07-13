@@ -13,6 +13,7 @@
 - [一次レビュー](./REVIEW.md)
 - [トップ3 Brand Stress Test](./stress-test/README.md) — `Exploratory / No selection`
 - [OVW-F01-06 Inevitable Refinement](./inevitable-refinement/README.md) — `Exploratory / Single lead / No adoption`
+- [OVW-F01-06 Institutional Growth](./institutional-growth/README.md) — `Exploratory / Same lead / Trusted-signature growth / No adoption`
 - [生成マニフェスト](./manifest.json)
 
 ## Exploration families
@@ -64,3 +65,5 @@ python3 design/explorations/open-verse-wordmark/generate.py --check
 これは方向探索であり、最終ロゴ、商標クリアランス、完成したタイプデザインではありません。一次選抜後に、字形の光学補正、実利用モック、類似調査、第三者による可読性評価が必要です。
 
 Brand Stress Test後の追加造形は、lead proof `OVW-F01-06`の輪郭精度と運用検証だけに限定しています。新案や追加symbolは作成していません。
+
+2026-07-13のInstitutional Growthは、同じ`OVW-F01-06`からラグジュアリーファッションのカテゴリコードを減らし、信頼、堅牢さ、制度的な強さを検証する成長フェーズです。別候補、正式採用、`RE:VERSE`の直接造形は追加していません。
