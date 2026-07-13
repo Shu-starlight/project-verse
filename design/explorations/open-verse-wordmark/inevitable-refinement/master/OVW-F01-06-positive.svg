@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 709 166" role="img"
+  aria-labelledby="OVW-F01-06-positive-title OVW-F01-06-positive-desc"
+  data-candidate-id="OVW-F01-06" data-polarity="positive"
+  data-shape-hash="b32390fa82f370bd7359b73196e2c68342239db7d793350a5aa3b5c1821b38f0" style="color:var(--verse-mark-color, #070A12)">
+  <title id="OVW-F01-06-positive-title">Exploratory OVW-F01-06 refined positive wordmark</title>
+  <desc id="OVW-F01-06-positive-desc">Not approved. Optical refinement of the existing OVW-F01-06 VERSE wordmark; no new logo direction or standalone symbol.</desc>
+  <metadata>{&quot;artwork&quot;: &quot;custom SVG geometry; no font dependency&quot;, &quot;candidateId&quot;: &quot;OVW-F01-06&quot;, &quot;clearSpaceMinimum&quot;: 80.0, &quot;finalEArm&quot;: 126.0, &quot;glyphWidths&quot;: [126.0, 112.0, 128.0, 122.0, 112.0], &quot;kind&quot;: &quot;inevitable refinement positive optical master&quot;, &quot;metrics&quot;: {&quot;e_horizontal&quot;: 22.0, &quot;e_vertical&quot;: 24.0, &quot;edge_inset&quot;: 0.0, &quot;polarity&quot;: &quot;positive&quot;, &quot;r_bowl&quot;: 23.5, &quot;r_leg&quot;: 24.0, &quot;s_curve&quot;: 23.5, &quot;v_diagonal&quot;: 25.0}, &quot;pairGaps&quot;: [22.0, 25.0, 22.0, 24.0], &quot;polarity&quot;: &quot;positive&quot;, &quot;shapeHash&quot;: &quot;b32390fa82f370bd7359b73196e2c68342239db7d793350a5aa3b5c1821b38f0&quot;, &quot;source&quot;: &quot;../../stress-test/optical-proofs/OVW-F01-06.svg&quot;, &quot;standaloneSymbolAdded&quot;: false, &quot;status&quot;: &quot;Exploratory — not approved&quot;, &quot;visibleInkWidth&quot;: 707.0}</metadata>
+  <g id="OVW-F01-06-refined-positive-wordmark" aria-label="VERSE" color="currentColor">
+    <path d="M 1 3 L 26 3 L 65 129 L 102 3 L 127 3 L 66 165 L 64 165 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="149" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="149" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="149" y="71" width="84" height="22" fill="currentColor"/>
+    <rect x="149" y="141" width="112" height="22" fill="currentColor"/>
+    <rect x="286" y="3" width="24" height="160" fill="currentColor"/>
+    <path d="M 298 15 H 360 C 372 15 379 26 379 45 C 379 64 372 75 360 75 H 298" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 340 79 C 348 79 357 82 363 90 L 412 163 L 388 163 L 347 97 C 344 92 341 85 340 79 Z" fill="currentColor"/>
+    <path d="M 540.92 27 C 529.94 2.2 463.2 4.2 454.3 46.2 C 447.6 77.8 468.94 81.4 497 89.4 C 531.16 99 554 108.7 543.36 132.6 C 531.1 160.2 462.84 161.4 450.64 135.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="582" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="582" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="582" y="71" width="126" height="22" fill="currentColor"/>
+    <rect x="582" y="141" width="112" height="22" fill="currentColor"/>
+  </g>
+</svg>

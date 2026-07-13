@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 1052" width="1660" height="1052"
+  role="img" aria-labelledby="document-title document-desc">
+  <title id="document-title">Exploratory OVW-F01-06 physical environment proof</title>
+  <desc id="document-desc">Not approved. Refined OVW-F01-06 shown in business-card, aluminum-engraving, embroidery, and signage simulations; real samples remain required.</desc>
+  <rect width="1660" height="1052" fill="#F2F4F8"/>
+  <text x="48" y="58" fill="#070A12" font-family="Arial, sans-serif" font-size="34" font-weight="700">PHYSICAL ENVIRONMENT PROOF · SINGLE LEAD</text>
+  <text x="48" y="88" fill="#5D6678" font-family="Arial, sans-serif" font-size="16">Single-color geometry only. SVG scenes are controlled comparisons, not evidence from production.</text>
+  <rect x="48" y="104" width="1564" height="38" rx="19" fill="#E6E2FF"/>
+  <text x="68" y="129" fill="#352B86" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">OVW-F01-06 ONLY · PRINT, METAL, THREAD, AND SIGNAGE REQUIRE REAL SAMPLES</text>
+  <g id="physical-0">
+    <rect x="52" y="166" width="760" height="390" rx="16" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="70" y="194" fill="#070A12" font-family="Arial, sans-serif" font-size="14" font-weight="700">Business card</text>
+    <rect x="182" y="228" width="520.0" height="292.0" rx="8" fill="#C9CFD9" opacity="0.55"/>
+    <rect x="172" y="216" width="520.0" height="292.0" rx="8" fill="#FFFFFF" stroke="#CCD2DC"/>
+    <g transform="translate(205.63 258) scale(0.37)" color="#070A12" opacity="1">
+    <path d="M 1 3 L 26 3 L 65 129 L 102 3 L 127 3 L 66 165 L 64 165 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="149" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="149" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="149" y="71" width="84" height="22" fill="currentColor"/>
+    <rect x="149" y="141" width="112" height="22" fill="currentColor"/>
+    <rect x="286" y="3" width="24" height="160" fill="currentColor"/>
+    <path d="M 298 15 H 360 C 372 15 379 26 379 45 C 379 64 372 75 360 75 H 298" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 340 79 C 348 79 357 82 363 90 L 412 163 L 388 163 L 347 97 C 344 92 341 85 340 79 Z" fill="currentColor"/>
+    <path d="M 540.92 27 C 529.94 2.2 463.2 4.2 454.3 46.2 C 447.6 77.8 468.94 81.4 497 89.4 C 531.16 99 554 108.7 543.36 132.6 C 531.1 160.2 462.84 161.4 450.64 135.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="582" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="582" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="582" y="71" width="126" height="22" fill="currentColor"/>
+    <rect x="582" y="141" width="112" height="22" fill="currentColor"/>
+  </g>
+    <text x="206" y="384" fill="#070A12" font-family="Arial, sans-serif" font-size="15" font-weight="700">Name Surname</text>
+    <text x="206" y="407" fill="#5D6678" font-family="Arial, sans-serif" font-size="11">VERSE</text>
+    <text x="206" y="464" fill="#9A3412" font-family="Arial, sans-serif" font-size="11" font-weight="700">32MM PASS CANDIDATE · REAL PRINT REQUIRED</text>
+  </g>
+  <g id="physical-1">
+    <rect x="848" y="166" width="760" height="390" rx="16" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="866" y="194" fill="#070A12" font-family="Arial, sans-serif" font-size="14" font-weight="700">Aluminum engraving</text>
+    <rect x="866" y="206" width="724" height="334" rx="10" fill="#B7BDC5"/>
+    <path d="M 876 234 H 1580 M 876 278 H 1580 M 876 322 H 1580 M 876 366 H 1580 M 876 410 H 1580" stroke="#C9CED4"/>
+    <g transform="translate(965.32 310) scale(0.68)" color="#505762" opacity="1">
+    <path d="M 1 3 L 26 3 L 65 129 L 102 3 L 127 3 L 66 165 L 64 165 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="149" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="149" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="149" y="71" width="84" height="22" fill="currentColor"/>
+    <rect x="149" y="141" width="112" height="22" fill="currentColor"/>
+    <rect x="286" y="3" width="24" height="160" fill="currentColor"/>
+    <path d="M 298 15 H 360 C 372 15 379 26 379 45 C 379 64 372 75 360 75 H 298" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 340 79 C 348 79 357 82 363 90 L 412 163 L 388 163 L 347 97 C 344 92 341 85 340 79 Z" fill="currentColor"/>
+    <path d="M 540.92 27 C 529.94 2.2 463.2 4.2 454.3 46.2 C 447.6 77.8 468.94 81.4 497 89.4 C 531.16 99 554 108.7 543.36 132.6 C 531.1 160.2 462.84 161.4 450.64 135.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="582" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="582" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="582" y="71" width="126" height="22" fill="currentColor"/>
+    <rect x="582" y="141" width="112" height="22" fill="currentColor"/>
+  </g>
+    <text x="910" y="512" fill="#9A3412" font-family="Arial, sans-serif" font-size="11" font-weight="700">35MM GATE · BURN WIDTH / MATERIAL SAMPLE REQUIRED</text>
+  </g>
+  <g id="physical-2">
+    <rect x="52" y="590" width="760" height="390" rx="16" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="70" y="618" fill="#070A12" font-family="Arial, sans-serif" font-size="14" font-weight="700">Embroidery</text>
+    <rect x="70" y="630" width="724" height="334" rx="10" fill="#D8D2C5"/>
+    <path d="M 70 664 H 794 M 70 706 H 794 M 70 748 H 794 M 70 790 H 794 M 70 832 H 794" stroke="#C5BDAE" stroke-dasharray="3 5"/>
+    <g transform="translate(167.31 734) scale(0.69)" color="#202630" opacity="1">
+    <path d="M 1 3 L 26 3 L 65 129 L 102 3 L 127 3 L 66 165 L 64 165 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="149" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="149" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="149" y="71" width="84" height="22" fill="currentColor"/>
+    <rect x="149" y="141" width="112" height="22" fill="currentColor"/>
+    <rect x="286" y="3" width="24" height="160" fill="currentColor"/>
+    <path d="M 298 15 H 360 C 372 15 379 26 379 45 C 379 64 372 75 360 75 H 298" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 340 79 C 348 79 357 82 363 90 L 412 163 L 388 163 L 347 97 C 344 92 341 85 340 79 Z" fill="currentColor"/>
+    <path d="M 540.92 27 C 529.94 2.2 463.2 4.2 454.3 46.2 C 447.6 77.8 468.94 81.4 497 89.4 C 531.16 99 554 108.7 543.36 132.6 C 531.1 160.2 462.84 161.4 450.64 135.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="582" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="582" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="582" y="71" width="126" height="22" fill="currentColor"/>
+    <rect x="582" y="141" width="112" height="22" fill="currentColor"/>
+  </g>
+    <g transform="translate(168.31 735) scale(0.69)" color="#F5F1E9" opacity="0.11">
+    <path d="M 1 3 L 26 3 L 65 129 L 102 3 L 127 3 L 66 165 L 64 165 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="149" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="149" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="149" y="71" width="84" height="22" fill="currentColor"/>
+    <rect x="149" y="141" width="112" height="22" fill="currentColor"/>
+    <rect x="286" y="3" width="24" height="160" fill="currentColor"/>
+    <path d="M 298 15 H 360 C 372 15 379 26 379 45 C 379 64 372 75 360 75 H 298" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 340 79 C 348 79 357 82 363 90 L 412 163 L 388 163 L 347 97 C 344 92 341 85 340 79 Z" fill="currentColor"/>
+    <path d="M 540.92 27 C 529.94 2.2 463.2 4.2 454.3 46.2 C 447.6 77.8 468.94 81.4 497 89.4 C 531.16 99 554 108.7 543.36 132.6 C 531.1 160.2 462.84 161.4 450.64 135.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="582" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="582" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="582" y="71" width="126" height="22" fill="currentColor"/>
+    <rect x="582" y="141" width="112" height="22" fill="currentColor"/>
+  </g>
+    <text x="114" y="936" fill="#9A3412" font-family="Arial, sans-serif" font-size="11" font-weight="700">65MM GATE · THREAD / FABRIC SAMPLE REQUIRED</text>
+  </g>
+  <g id="physical-3">
+    <rect x="848" y="590" width="760" height="390" rx="16" fill="#FFFFFF" stroke="#D7DCE5"/>
+    <text x="866" y="618" fill="#070A12" font-family="Arial, sans-serif" font-size="14" font-weight="700">Signage</text>
+    <rect x="866" y="630" width="724" height="334" rx="10" fill="#DADDE2"/>
+    <rect x="904" y="658" width="648" height="256" fill="#F4F2ED" stroke="#C5C8CE"/>
+    <g transform="translate(987.36 744) scale(0.64)" color="#070A12" opacity="1">
+    <path d="M 1 3 L 26 3 L 65 129 L 102 3 L 127 3 L 66 165 L 64 165 Z" fill="currentColor" fill-rule="nonzero"/>
+    <rect x="149" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="149" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="149" y="71" width="84" height="22" fill="currentColor"/>
+    <rect x="149" y="141" width="112" height="22" fill="currentColor"/>
+    <rect x="286" y="3" width="24" height="160" fill="currentColor"/>
+    <path d="M 298 15 H 360 C 372 15 379 26 379 45 C 379 64 372 75 360 75 H 298" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M 340 79 C 348 79 357 82 363 90 L 412 163 L 388 163 L 347 97 C 344 92 341 85 340 79 Z" fill="currentColor"/>
+    <path d="M 540.92 27 C 529.94 2.2 463.2 4.2 454.3 46.2 C 447.6 77.8 468.94 81.4 497 89.4 C 531.16 99 554 108.7 543.36 132.6 C 531.1 160.2 462.84 161.4 450.64 135.8" fill="none" stroke="currentColor" stroke-width="23.5" stroke-linecap="butt" stroke-linejoin="round"/>
+    <rect x="582" y="3" width="24" height="160" fill="currentColor"/>
+    <rect x="582" y="3" width="110" height="22" fill="currentColor"/>
+    <rect x="582" y="71" width="126" height="22" fill="currentColor"/>
+    <rect x="582" y="141" width="112" height="22" fill="currentColor"/>
+  </g>
+    <text x="930" y="938" fill="#9A3412" font-family="Arial, sans-serif" font-size="11" font-weight="700">VECTOR PASS CANDIDATE · DISTANCE / FABRICATION TEST REQUIRED</text>
+  </g>
+</svg>
