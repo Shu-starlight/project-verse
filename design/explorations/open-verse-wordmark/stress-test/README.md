@@ -22,6 +22,10 @@ The source studies remain unchanged. Files under [`optical-proofs/`](./optical-p
 
 The favicon and app-icon scenes deliberately use the full wordmark. No monogram or substitute symbol is introduced to hide a small-size failure.
 
+## Follow-up
+
+The 2026-07-13 [Inevitable Refinement](../inevitable-refinement/README.md) continues only the `OVW-F01-06` lead proof. It preserves this phase as a three-candidate historical comparison and does not alter the source studies or the findings recorded here.
+
 ## Regenerate and verify
 
 The stress-test assets use the existing custom SVG geometry and Python standard library only.

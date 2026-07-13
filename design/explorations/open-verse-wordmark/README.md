@@ -12,6 +12,8 @@
 - [100案カタログ](./catalog.md)
 - [一次レビュー](./REVIEW.md)
 - [トップ3 Brand Stress Test](./stress-test/README.md) — `Exploratory / No selection`
+- [OVW-F01-06 Inevitable Refinement](./inevitable-refinement/README.md) — `Exploratory / Single lead / No adoption`
+- [OVW-F01-06 Institutional Growth](./institutional-growth/README.md) — `Exploratory / Same lead / Trusted-signature growth / No adoption`
 - [生成マニフェスト](./manifest.json)
 
 ## Exploration families
@@ -44,7 +46,7 @@
 2. 最終Eの継続が、矢印やUI記号へ誤読されない。
 3. 96px / 48px幅と明暗背景で主要な特徴が残る。
 4. 単色印刷、刺繍、レーザー刻印へ単純化できる。
-5. `VERSE Studio` や `VERSE Platform` のロックアップへ拡張できる。
+5. 会社・プロダクトのアーキテクチャが承認された後も、同じマスターブランド規律で運用できる。
 6. 類似図形・商標調査を通過するまで正式採用しない。
 
 ## Regenerate and verify
@@ -61,3 +63,7 @@ python3 design/explorations/open-verse-wordmark/generate.py --check
 ## Important limitation
 
 これは方向探索であり、最終ロゴ、商標クリアランス、完成したタイプデザインではありません。一次選抜後に、字形の光学補正、実利用モック、類似調査、第三者による可読性評価が必要です。
+
+Brand Stress Test後の追加造形は、lead proof `OVW-F01-06`の輪郭精度と運用検証だけに限定しています。新案や追加symbolは作成していません。
+
+2026-07-13のInstitutional Growthは、同じ`OVW-F01-06`からラグジュアリーファッションのカテゴリコードを減らし、信頼、堅牢さ、制度的な強さを検証する成長フェーズです。別候補、正式採用、`RE:VERSE`の直接造形は追加していません。
